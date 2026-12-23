@@ -4,6 +4,7 @@ import { QuietAccess } from '../../features/opening-hours/components/QuietAccess
 import { GateSafety } from '../../features/opening-hours/components/GateSafety/GateSafety'
 import { StaySchedule } from '../../features/opening-hours/components/StaySchedule/StaySchedule'
 import { OpeningHoursFooter } from '../../features/opening-hours/components/OpeningHoursFooter/OpeningHoursFooter'
+import { PoolSchedule } from '../../features/rules/components/PoolSchedule/PoolSchedule'
 import styles from '../../features/opening-hours/opening-hours.module.css'
 
 export function OpeningHours() {
@@ -13,6 +14,7 @@ export function OpeningHours() {
       <FreeAccess />
       <QuietAccess />
       <GateSafety />
+      <PoolSchedule />
       <StaySchedule />
       <OpeningHoursFooter />
     </div>

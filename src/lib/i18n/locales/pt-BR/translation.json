@@ -211,6 +211,36 @@
         "description": "É proibido levar copos de vidro, garrafas de vidro, latas ou objetos cortantes para a área da piscina."
       }
     },
+    "poolSchedule": {
+      "title": "Horário de funcionamento da piscina",
+      "daily": "Diariamente",
+      "maintenance": "Após as {{end}}, a piscina será fechada para a realização dos procedimentos de limpeza, manutenção e tratamento da água, garantindo condições adequadas de higiene e segurança para utilização no dia seguinte."
+    },
+    "poolGate": {
+      "title": "Segurança e controle de acesso",
+      "subtitle": "Prevenção de acidentes",
+      "description": "Por motivos de segurança, especialmente para prevenir acidentes envolvendo crianças, o portão de acesso à piscina deverá permanecer fechado e devidamente travado em todos os momentos.",
+      "warning": "Esta regra permanece válida mesmo quando houver hóspedes utilizando a piscina.",
+      "latch": {
+        "title": "Trinco de segurança",
+        "description": "Ao entrar ou sair da área da piscina, certifique-se de fechar o portão e acionar o trinco de segurança localizado no canto superior direito."
+      }
+    },
+    "poolRestrictions": {
+      "title": "Restrições de segurança",
+      "description": "Visando preservar a integridade física e a segurança de todos os hóspedes, é expressamente proibida a utilização da piscina nas seguintes situações:",
+      "items": {
+        "heavyRain": "Tempestades ou chuvas intensas.",
+        "lightning": "Ocorrência de raios ou relâmpagos.",
+        "thunder": "Ocorrência de trovões, mesmo na ausência de chuva.",
+        "powerOutage": "Interrupção ou instabilidade no fornecimento de energia elétrica."
+      },
+      "emergency": {
+        "title": "Em caso de risco",
+        "description": "Caso alguma dessas situações ocorra durante a utilização da piscina, os hóspedes deverão sair imediatamente da água, deixar a área da piscina e dirigir-se a um local seguro."
+      },
+      "reopening": "A utilização da piscina somente poderá ser retomada após a normalização das condições de segurança."
+    },
     "schedule": {
       "title": "Entrada e saída",
       "checkIn": "{{start}} às {{end}}",

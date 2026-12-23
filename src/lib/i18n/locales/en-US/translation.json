@@ -209,6 +209,36 @@
       "objects": {
         "title": "Glass, Cans and Sharp Objects",
         "description": "Glass cups, glass bottles, cans and sharp objects are prohibited in the swimming pool area."
+      },
+      "poolSchedule": {
+        "title": "Swimming Pool Hours",
+        "daily": "Daily",
+        "maintenance": "After {{end}}, the swimming pool will be closed for cleaning, maintenance and water treatment to ensure appropriate hygiene and safety conditions for the following day."
+      },
+      "poolGate": {
+        "title": "Safety and Access Control",
+        "subtitle": "Accident Prevention",
+        "description": "For safety reasons, particularly to prevent accidents involving children, the swimming pool access gate must remain closed and securely latched at all times.",
+        "warning": "This rule applies even when guests are using the swimming pool.",
+        "latch": {
+          "title": "Safety Latch",
+          "description": "When entering or leaving the swimming pool area, make sure to close the gate and secure the safety latch located in its upper-right corner."
+        }
+      },
+      "poolRestrictions": {
+        "title": "Safety Restrictions",
+        "description": "To protect the health and safety of all guests, use of the swimming pool is strictly prohibited under the following circumstances:",
+        "items": {
+          "heavyRain": "Storms or heavy rainfall.",
+          "lightning": "Lightning activity, including visible lightning flashes.",
+          "thunder": "Thunder, even in the absence of rain.",
+          "powerOutage": "Power outages or instability in the electrical supply."
+        },
+        "emergency": {
+          "title": "In the Event of a Safety Hazard",
+          "description": "If any of these conditions occur while using the swimming pool, guests must immediately exit the water, leave the pool area and proceed to a safe location."
+        },
+        "reopening": "Use of the swimming pool may only resume once safe conditions have been restored."
       }
     },
     "schedule": {
