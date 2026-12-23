@@ -340,5 +340,55 @@
       "title": "Respect Everyone's Rest",
       "description": "Thank you for your understanding and cooperation. Small gestures make everyone's stay more peaceful and enjoyable."
     }
+  },
+  "smoking": {
+    "title": "Smoking Policy",
+    "description": "Please respect the permitted smoking areas and help us maintain a clean, safe and pleasant environment for all guests.",
+    "areas": {
+      "prohibited": {
+        "title": "No Smoking",
+        "indoor": "Inside the chalets",
+        "pool": "Swimming pool area"
+      },
+      "permitted": {
+        "title": "Smoking Permitted",
+        "location": "Open outdoor areas, except the swimming pool area.",
+        "description": "Please respect the comfort of other guests and prevent smoke from drifting into accommodations or toward nearby people."
+      }
+    },
+    "disposal": {
+      "title": "Responsible Disposal",
+      "warning": "Discarding cigarette butts, ashes or other smoking-related waste on the ground is strictly prohibited.",
+      "description": "Always use appropriate ashtrays or disposal containers. Never discard smoking waste in gardens, plant pots, drains or other unsuitable areas.",
+      "instructions": "Make sure cigarettes are completely extinguished before disposal. Never discard lit cigarettes, burning embers or hot ashes in regular trash bins.",
+      "support": "If you cannot find an appropriate disposal container, please ask our team for assistance."
+    },
+    "safety": {
+      "title": "Safety and Courtesy",
+      "extinguish": {
+        "title": "Extinguish Cigarettes Completely",
+        "description": "Make sure no burning embers remain. Use water or sand in a suitable nonflammable container to ensure the cigarette is fully extinguished."
+      },
+      "fire": {
+        "title": "Prevent Fires",
+        "description": "Keep lit cigarettes away from vegetation, dry leaves, fabrics and flammable materials. Never leave lit cigarettes unattended."
+      },
+      "smoke": {
+        "title": "Respect Other Guests",
+        "description": "Keep away from doors, windows and other people to prevent smoke from entering accommodations or causing discomfort."
+      },
+      "children": {
+        "title": "Protect Children",
+        "description": "Keep cigarettes, cigarette butts, matches and lighters out of children's reach. Avoid smoking near children."
+      },
+      "cleanliness": {
+        "title": "Keep the Property Clean",
+        "description": "Do not leave ashes, cigarette butts or packaging in shared areas. Keep the property clean and help protect the surrounding environment."
+      }
+    },
+    "footer": {
+      "title": "Thank You for Your Cooperation!",
+      "description": "Following these guidelines helps ensure a safe, clean and pleasant stay for everyone."
+    }
   }
 }

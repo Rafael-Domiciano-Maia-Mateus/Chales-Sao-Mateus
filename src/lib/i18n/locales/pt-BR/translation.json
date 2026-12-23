@@ -340,5 +340,55 @@
       "title": "Respeite o descanso de todos",
       "description": "Agradecemos sua compreensão e colaboração. Pequenas atitudes tornam a hospedagem mais tranquila e agradável para todos."
     }
+  },
+  "smoking": {
+    "title": "Fumantes",
+    "description": "Respeite as áreas permitidas e contribua para um ambiente limpo, seguro e agradável para todos os hóspedes.",
+    "areas": {
+      "prohibited": {
+        "title": "Proibido fumar",
+        "indoor": "Interior dos chalés",
+        "pool": "Área da piscina"
+      },
+      "permitted": {
+        "title": "Fumar é permitido",
+        "location": "Áreas externas abertas, exceto a área da piscina.",
+        "description": "Pedimos que respeite o conforto dos demais hóspedes, evitando que a fumaça alcance as acomodações e as pessoas próximas."
+      }
+    },
+    "disposal": {
+      "title": "Descarte consciente",
+      "warning": "É expressamente proibido descartar bitucas de cigarro, cinzas ou outros resíduos relacionados ao fumo no chão.",
+      "description": "Utilize sempre cinzeiros ou recipientes apropriados para o descarte. Nunca descarte esses resíduos em jardins, vasos de plantas, ralos ou demais áreas inadequadas.",
+      "instructions": "Antes de realizar o descarte, certifique-se de que o cigarro esteja completamente apagado. Nunca descarte cigarros acesos, brasas ou cinzas quentes em lixeiras comuns.",
+      "support": "Caso não encontre um recipiente adequado para o descarte, solicite orientação à nossa equipe."
+    },
+    "safety": {
+      "title": "Cuidados e orientações",
+      "extinguish": {
+        "title": "Apague completamente o cigarro",
+        "description": "Certifique-se de que não restem brasas. Utilize água ou areia em um recipiente apropriado e não inflamável para garantir a extinção completa."
+      },
+      "fire": {
+        "title": "Previna incêndios",
+        "description": "Mantenha cigarros acesos longe de vegetação, folhas secas, tecidos e materiais inflamáveis. Nunca deixe cigarros acesos sem supervisão."
+      },
+      "smoke": {
+        "title": "Respeite os demais hóspedes",
+        "description": "Mantenha distância de portas, janelas e outras pessoas, evitando que a fumaça alcance o interior das acomodações ou cause desconforto."
+      },
+      "children": {
+        "title": "Proteja as crianças",
+        "description": "Mantenha cigarros, bitucas, fósforos e isqueiros fora do alcance de crianças. Evite fumar próximo a elas."
+      },
+      "cleanliness": {
+        "title": "Preserve a limpeza do local",
+        "description": "Não deixe cinzas, bitucas ou embalagens nas áreas de convivência. Mantenha o ambiente limpo e preserve a natureza ao nosso redor."
+      }
+    },
+    "footer": {
+      "title": "Agradecemos sua colaboração!",
+      "description": "O respeito às orientações contribui para uma hospedagem segura, limpa e agradável para todos."
+    }
   }
 }
