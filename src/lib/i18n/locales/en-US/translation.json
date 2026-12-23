@@ -390,5 +390,98 @@
       "title": "Thank You for Your Cooperation!",
       "description": "Following these guidelines helps ensure a safe, clean and pleasant stay for everyone."
     }
+  },
+  "safety": {
+    "title": "Safety",
+    "description": "Your safety is a priority. Learn about our preventive measures and guidelines for a safe and peaceful stay.",
+    "monitoring": {
+      "title": "Security Camera Monitoring",
+      "description": "The outdoor areas of Chalés São Mateus are monitored by security cameras operating 24 hours a day.",
+      "notice": "Safety and prevention for all guests."
+    },
+    "poolSection": "Swimming Pool Safety",
+    "guidelines": {
+      "property": {
+        "title": "Property Security",
+        "items": {
+          "lockDoors": "When leaving your accommodation, make sure all doors and windows are properly closed and locked.",
+          "visitors": "Do not allow unauthorized individuals to enter the property.",
+          "belongings": "Take care of your personal belongings and avoid leaving valuables exposed.",
+          "suspiciousActivity": "Immediately report suspicious activity or any situation that may compromise safety to the property management."
+        }
+      },
+      "electrical": {
+        "title": "Electrical Safety and Fire Prevention",
+        "items": {
+          "turnOffDevices": "When leaving your accommodation, turn off air conditioners, fans, televisions, lights and other equipment that does not need to remain in operation.",
+          "unplugChargers": "Unplug phone chargers, laptop chargers and other charging devices when they are not in use.",
+          "charging": "Do not leave electronic devices charging unattended.",
+          "overload": "Avoid overloading electrical outlets with extension cords, adapters or multiple electrical devices.",
+          "wetHands": "Never handle electrical outlets or electrical equipment with wet hands.",
+          "installations": "Do not modify, repair or improvise electrical installations within the accommodation.",
+          "reportIssues": "If you notice a burning smell, sparks, overheating or electrical faults, stop using the equipment when safe to do so and immediately notify the property management.",
+          "essentialDevices": "Refrigerators, minibars and other equipment requiring continuous operation must remain switched on."
+        }
+      },
+      "weather": {
+        "title": "Severe Weather Conditions",
+        "items": {
+          "shelter": "During thunderstorms, seek shelter inside a safe building.",
+          "outdoorAreas": "Avoid remaining in open outdoor areas during heavy rain and storms.",
+          "trees": "Do not shelter under trees or near exposed metal structures during thunderstorms.",
+          "waterActivities": "Immediately stop all water activities if you see lightning or hear thunder, even when it is not raining.",
+          "administration": "Follow all safety instructions provided by the property management."
+        }
+      },
+      "pool": {
+        "title": "Accident Prevention",
+        "items": {
+          "children": "Children must remain under direct and constant adult supervision while in the swimming pool area, even if they know how to swim.",
+          "running": "Avoid running around the swimming pool, especially on wet surfaces.",
+          "diving": "Do not engage in dangerous diving, unsafe jumps or activities that may compromise safety.",
+          "dangerousObjects": "Glass containers, cans and sharp objects are prohibited in the swimming pool area."
+        }
+      }
+    },
+    "checklist": {
+      "title": "Before Leaving Your Chalet",
+      "description": "Review these safety precautions before heading out to enjoy your day.",
+      "progress": "Progress",
+      "items": {
+        "airConditioning": "Turn off the air conditioner.",
+        "devices": "Turn off lights, fans and the television.",
+        "chargers": "Unplug chargers.",
+        "stove": "Make sure the stove is turned off, if available in your accommodation.",
+        "doors": "Close and lock doors and windows.",
+        "gate": "Close the main gate when leaving."
+      },
+      "success": "All items checked. Enjoy your day!",
+      "reset": "Reset Checklist"
+    },
+    "emergency": {
+      "title": "Emergency Contacts",
+      "shortcut": "View Emergency Contacts",
+      "description": "In situations involving immediate danger, call the appropriate emergency service directly. Notify the property management as soon as it is safe to do so.",
+      "call": "Call {{service}} at {{number}}",
+      "services": {
+        "fireDepartment": {
+          "title": "Fire Department",
+          "description": "Fires, drowning incidents and rescues."
+        },
+        "ambulance": {
+          "title": "SAMU — Ambulance Service",
+          "description": "Urgent medical situations and emergencies."
+        },
+        "police": {
+          "title": "Military Police",
+          "description": "Public safety emergencies."
+        }
+      }
+    },
+    "support": {
+      "title": "Property Management",
+      "description": "If you have any questions, experience problems with the facilities or identify a situation that may compromise safety, please contact our team.",
+      "whatsapp": "Contact Us via WhatsApp"
+    }
   }
 }

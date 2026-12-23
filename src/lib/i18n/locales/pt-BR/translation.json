@@ -390,5 +390,98 @@
       "title": "Agradecemos sua colaboração!",
       "description": "O respeito às orientações contribui para uma hospedagem segura, limpa e agradável para todos."
     }
+  },
+  "safety": {
+    "title": "Segurança",
+    "description": "Sua segurança é uma prioridade. Conheça nossas medidas preventivas e orientações para uma hospedagem tranquila e segura.",
+    "monitoring": {
+      "title": "Monitoramento por câmeras",
+      "description": "As áreas externas dos Chalés São Mateus possuem câmeras de segurança em funcionamento durante as 24 horas do dia.",
+      "notice": "Segurança e prevenção para todos os hóspedes."
+    },
+    "poolSection": "Segurança na piscina",
+    "guidelines": {
+      "property": {
+        "title": "Segurança patrimonial",
+        "items": {
+          "lockDoors": "Ao sair da acomodação, certifique-se de que todas as portas e janelas estejam devidamente fechadas e trancadas.",
+          "visitors": "Não permita o acesso de pessoas que não estejam autorizadas a permanecer nas dependências dos chalés.",
+          "belongings": "Cuide de seus pertences pessoais e evite deixar objetos de valor expostos.",
+          "suspiciousActivity": "Comunique imediatamente à administração qualquer atividade suspeita ou situação que possa comprometer a segurança."
+        }
+      },
+      "electrical": {
+        "title": "Segurança elétrica e prevenção de incêndios",
+        "items": {
+          "turnOffDevices": "Ao sair da acomodação, desligue o ar-condicionado, ventiladores, televisores, luzes e demais equipamentos que não necessitem permanecer em funcionamento.",
+          "unplugChargers": "Retire carregadores de celulares, notebooks e outros dispositivos das tomadas quando não estiverem em uso.",
+          "charging": "Não deixe dispositivos eletrônicos carregando sem supervisão.",
+          "overload": "Evite sobrecarregar tomadas com extensões, adaptadores ou múltiplos equipamentos elétricos.",
+          "wetHands": "Nunca manuseie tomadas ou equipamentos elétricos com as mãos molhadas.",
+          "installations": "Não realize alterações, reparos ou improvisações nas instalações elétricas da acomodação.",
+          "reportIssues": "Ao identificar cheiro de queimado, faíscas, superaquecimento ou falhas elétricas, interrompa o uso do equipamento com segurança e comunique imediatamente à administração.",
+          "essentialDevices": "Geladeiras, frigobares e demais equipamentos que necessitem de funcionamento contínuo devem permanecer ligados."
+        }
+      },
+      "weather": {
+        "title": "Condições climáticas adversas",
+        "items": {
+          "shelter": "Durante tempestades, procure abrigo em uma edificação segura.",
+          "outdoorAreas": "Evite permanecer em áreas abertas durante chuvas intensas e tempestades.",
+          "trees": "Não procure abrigo sob árvores ou próximo a estruturas metálicas expostas durante tempestades.",
+          "waterActivities": "Interrompa imediatamente as atividades aquáticas ao identificar raios ou ouvir trovões, mesmo na ausência de chuva.",
+          "administration": "Respeite as orientações de segurança fornecidas pela administração dos chalés."
+        }
+      },
+      "pool": {
+        "title": "Prevenção de acidentes",
+        "items": {
+          "children": "Crianças devem permanecer sob supervisão direta e constante de um adulto responsável durante a permanência na área da piscina, mesmo quando souberem nadar.",
+          "running": "Evite correr ao redor da piscina, especialmente em superfícies molhadas.",
+          "diving": "Não realize mergulhos perigosos, saltos inadequados ou brincadeiras que possam comprometer a segurança.",
+          "dangerousObjects": "Não utilize recipientes de vidro, latas ou objetos cortantes na área da piscina."
+        }
+      }
+    },
+    "checklist": {
+      "title": "Antes de sair do chalé",
+      "description": "Confira estes cuidados antes de sair para aproveitar seu passeio.",
+      "progress": "Progresso",
+      "items": {
+        "airConditioning": "Desligar o ar-condicionado.",
+        "devices": "Desligar luzes, ventiladores e televisão.",
+        "chargers": "Retirar carregadores da tomada.",
+        "stove": "Conferir se o fogão está desligado, caso exista na acomodação.",
+        "doors": "Fechar e trancar portas e janelas.",
+        "gate": "Fechar o portão principal ao sair."
+      },
+      "success": "Tudo conferido. Aproveite seu passeio!",
+      "reset": "Reiniciar checklist"
+    },
+    "emergency": {
+      "title": "Contatos de emergência",
+      "shortcut": "Acessar contatos de emergência",
+      "description": "Em situações de risco imediato, acione diretamente o serviço de emergência adequado. Comunique também à administração assim que for seguro.",
+      "call": "Ligar para {{service}}, número {{number}}",
+      "services": {
+        "fireDepartment": {
+          "title": "Corpo de Bombeiros",
+          "description": "Incêndios, afogamentos e resgates."
+        },
+        "ambulance": {
+          "title": "SAMU",
+          "description": "Urgências e emergências médicas."
+        },
+        "police": {
+          "title": "Polícia Militar",
+          "description": "Emergências de segurança pública."
+        }
+      }
+    },
+    "support": {
+      "title": "Administração dos chalés",
+      "description": "Em caso de dúvidas, problemas nas instalações ou situações que comprometam a segurança, comunique nossa equipe.",
+      "whatsapp": "Entrar em contato pelo WhatsApp"
+    }
   }
 }

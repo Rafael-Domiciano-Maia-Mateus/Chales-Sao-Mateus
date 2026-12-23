@@ -1,0 +1,634 @@
+.page {
+  width: 100%;
+  max-width: 640px;
+  margin-inline: auto;
+  padding: 24px 16px 32px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  color: var(--color-text-primary, #183b50);
+}
+
+/* Header */
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  padding-block: 20px;
+  text-align: center;
+}
+
+.headerIcon {
+  width: 80px;
+  height: 80px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 24px;
+  background: rgba(36, 107, 152, 0.12);
+  color: var(--color-accent, #246b98);
+}
+
+.header h1 {
+  margin: 0;
+
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.header p {
+  max-width: 420px;
+  margin: 0;
+
+  color: var(--color-text-secondary, #6e675d);
+  line-height: 1.6;
+}
+
+/* Emergency shortcut */
+
+.emergencyShortcut {
+  display: block;
+
+  padding: 14px 18px;
+
+  border: 1px solid #d5aaa2;
+  border-radius: 14px;
+
+  background: #f7e6e2;
+  color: #992c26;
+
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Camera monitoring */
+
+.monitoringCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+
+  padding: 32px 24px;
+
+  border-radius: 28px;
+
+  background: linear-gradient(145deg, #183b50, #254e66);
+
+  box-shadow: 0 10px 28px rgba(24, 59, 80, 0.15);
+
+  color: #fff;
+  text-align: center;
+}
+
+.monitoringIcon {
+  width: 80px;
+  height: 80px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 24px;
+
+  background: rgba(255, 255, 255, 0.1);
+  color: #dce8ef;
+}
+
+.monitoringTime {
+  font-size: clamp(3rem, 12vw, 4.5rem);
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.monitoringCard h2 {
+  margin: 0;
+
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.monitoringCard p {
+  max-width: 420px;
+  margin: 0;
+
+  color: #dce8ef;
+
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.monitoringNotice {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+  color: #dce8ef;
+
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.monitoringNotice svg {
+  flex-shrink: 0;
+}
+
+/* Shared sections */
+
+.section,
+.poolSection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section > h2,
+.poolSection > h2 {
+  margin: 0;
+
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cardHeader h2 {
+  margin: 0;
+
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+}
+
+/* Safety guidelines */
+
+.guidelineCard {
+  --guideline-accent: #246b98;
+  --guideline-icon-bg: #dce8ef;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  padding: 24px;
+
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 24px;
+
+  background: var(--color-surface, #f5f1e9);
+}
+
+.guidelineCard[data-category='electrical'] {
+  --guideline-accent: #94621e;
+  --guideline-icon-bg: #ead6af;
+
+  background: #f4e7cf;
+  border-color: #dcc69f;
+  color: #80531c;
+}
+
+.guidelineCard[data-category='weather'] {
+  --guideline-accent: #40557c;
+  --guideline-icon-bg: #cbd5e5;
+
+  background: #dce3ec;
+  border-color: #c5d0df;
+  color: #34496c;
+}
+
+.guidelineIcon,
+.checklistIcon {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 16px;
+
+  background: var(--guideline-icon-bg, #dce8ef);
+  color: var(--guideline-accent, #246b98);
+}
+
+.guidelineList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guidelineList li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.guidelineList svg {
+  flex-shrink: 0;
+  margin-top: 4px;
+
+  color: var(--guideline-accent, #246b98);
+}
+
+/* Departure checklist */
+
+.checklistCard {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  padding: 24px;
+
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 24px;
+
+  background: var(--color-surface, #f5f1e9);
+}
+
+.checklistCard > p {
+  margin: 0;
+
+  color: var(--color-text-secondary, #6e675d);
+
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.progressInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 0.85rem;
+}
+
+.progressBar {
+  appearance: none;
+
+  width: 100%;
+  height: 8px;
+
+  overflow: hidden;
+
+  border: none;
+  border-radius: 999px;
+
+  background: #d8d4cc;
+  color: #40846b;
+}
+
+.progressBar::-webkit-progress-bar {
+  background: #d8d4cc;
+  border-radius: 999px;
+}
+
+.progressBar::-webkit-progress-value {
+  background: #40846b;
+  border-radius: 999px;
+  transition: width 200ms ease;
+}
+
+.progressBar::-moz-progress-bar {
+  background: #40846b;
+  border-radius: 999px;
+}
+
+.checklistItems {
+  display: flex;
+  flex-direction: column;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.checklistItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  min-height: 48px;
+  padding-block: 12px;
+
+  border-bottom: 1px solid var(--color-border, #d8d4cc);
+
+  font-size: 0.9rem;
+  line-height: 1.6;
+
+  cursor: pointer;
+}
+
+.checklistItem input {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+
+  margin: 0;
+
+  accent-color: #40846b;
+  cursor: pointer;
+}
+
+.checklistItem[data-completed='true'] span {
+  color: var(--color-text-secondary, #6e675d);
+  text-decoration: line-through;
+}
+
+.successNotice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 16px;
+
+  border-radius: 14px;
+  background: #e0ece3;
+  color: #315e47;
+
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.successNotice svg {
+  flex-shrink: 0;
+}
+
+.resetButton {
+  min-height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 10px 16px;
+
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 14px;
+
+  background: transparent;
+  color: var(--color-accent, #246b98);
+
+  font: inherit;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.resetButton:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Emergency contacts */
+
+.emergencyNotice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  padding: 16px;
+
+  border-radius: 16px;
+
+  background: #f7e6e2;
+  color: #992c26;
+}
+
+.emergencyNotice svg {
+  flex-shrink: 0;
+}
+
+.emergencyNotice p {
+  margin: 0;
+
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.emergencyList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.emergencyCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  min-height: 84px;
+  padding: 18px;
+
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 20px;
+
+  background: var(--color-surface, #f5f1e9);
+
+  color: inherit;
+  text-decoration: none;
+}
+
+.emergencyIcon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 14px;
+
+  background: #f0d8d3;
+  color: #992c26;
+}
+
+.emergencyCard[data-service='police'] .emergencyIcon {
+  background: #dce8ef;
+  color: #246b98;
+}
+
+.emergencyContent {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.emergencyContent strong {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.emergencyContent span {
+  color: var(--color-text-secondary, #6e675d);
+
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.emergencyNumber {
+  color: #992c26;
+
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.emergencyCard[data-service='police'] .emergencyNumber {
+  color: #246b98;
+}
+
+.emergencyCard > svg {
+  flex-shrink: 0;
+
+  color: var(--color-text-secondary, #6e675d);
+}
+
+/* Administration support */
+
+.supportCard {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  padding: 24px;
+
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 24px;
+
+  background: var(--color-surface, #f5f1e9);
+}
+
+.supportCard h3 {
+  margin: 0;
+
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.supportCard p {
+  margin: 0;
+
+  color: var(--color-text-secondary, #6e675d);
+
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.supportLink,
+.whatsappButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-height: 48px;
+  padding: 12px 16px;
+
+  border-radius: 14px;
+
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.supportLink {
+  border: 1px solid var(--color-border, #d8d4cc);
+
+  color: var(--color-accent, #246b98);
+}
+
+.supportLink span {
+  flex: 1;
+  min-width: 0;
+}
+
+.whatsappButton {
+  background: #24734d;
+  color: #fff;
+}
+
+/* Accessibility */
+
+.emergencyShortcut:focus-visible,
+.emergencyCard:focus-visible,
+.resetButton:focus-visible,
+.supportLink:focus-visible,
+.whatsappButton:focus-visible,
+.checklistItem input:focus-visible {
+  outline: 3px solid var(--color-accent, #246b98);
+  outline-offset: 4px;
+}
+
+#emergency-contacts {
+  scroll-margin-top: 100px;
+}
+
+/* Responsive */
+
+@media (max-width: 360px) {
+  .monitoringCard,
+  .guidelineCard,
+  .checklistCard,
+  .supportCard {
+    padding: 18px;
+  }
+
+  .emergencyCard {
+    padding: 14px;
+    gap: 8px;
+  }
+
+  .emergencyIcon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .emergencyNumber {
+    font-size: 1.25rem;
+  }
+
+  .cardHeader {
+    gap: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progressBar::-webkit-progress-value {
+    transition: none;
+  }
+}
