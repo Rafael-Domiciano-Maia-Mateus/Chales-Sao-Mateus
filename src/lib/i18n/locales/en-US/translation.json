@@ -550,5 +550,84 @@
     },
     "addressNotice": "Confirm the street number directly with the business before traveling.",
     "disclaimer": "Opening hours, services, prices, and contact information may change, especially during holidays and peak seasons. Please check directly with the business. Services and orders are the responsibility of the respective businesses."
+  },
+  "experiences": {
+    "title": "Experiences",
+    "description": "Discover new places, explore Ubatuba's natural beauty, and enjoy unforgettable moments during your stay.",
+    "city": "Ubatuba — SP, Brazil",
+    "searchPlaceholder": "Search experiences...",
+    "clearSearch": "Clear search",
+    "filtersLabel": "Filter experiences",
+    "results_one": "{{count}} experience found",
+    "results_other": "{{count}} experiences found",
+    "operator": "Tour operator",
+    "daily": "Open daily",
+    "onRequest": "Upon request",
+    "filters": {
+      "all": "All",
+      "attractions": "Tourist Attractions",
+      "boatTours": "Boat Tours",
+      "fishing": "Fishing"
+    },
+    "categories": {
+      "attractions": "Tourist Attraction",
+      "boatTours": "Boat Tours",
+      "fishing": "Fishing"
+    },
+    "descriptions": {
+      "aquarium": "Discover the diversity of marine life through an educational experience for the whole family. Explore different aquatic environments and learn about the importance of ocean conservation.",
+      "tamar": "Discover sea turtle conservation efforts and observe these incredible animals up close. An experience combining nature, education, and environmental awareness.",
+      "albacora": "Explore the beauty of Ubatuba's coastline aboard the Albacora speedboat. Discover available itineraries and enjoy a new perspective of the city.",
+      "preserva": "Discover Ubatuba's beaches and islands on a boat tour or enjoy a fishing experience surrounded by the natural beauty of Sao Paulo's northern coastline."
+    },
+    "highlights": {
+      "penguins": "Penguin Exhibit",
+      "sharksAndRays": "Sharks and Rays",
+      "marineLifeMuseum": "Marine Life Museum",
+      "covered": "Indoor Attraction",
+      "environmentalEducation": "Environmental Education",
+      "seaTurtles": "Sea Turtles",
+      "caicaraMuseum": "Caiçara Museum",
+      "biologistForADay": "Biologist for a Day"
+    },
+    "specialHours": {
+      "title": "Special Opening Hours",
+      "closed": "Closed"
+    },
+    "pricing": {
+      "title": "Admission Prices",
+      "updatedAt": "Last updated: {{date}}",
+      "notice": "Reference prices are subject to change. Check the official ticket office for current prices, discounts, and free admission requirements.",
+      "labels": {
+        "full": "Full Admission",
+        "half": "Half-price Admission",
+        "familyPlusOne": "2 adults + 1 child or senior",
+        "familyPlusTwo": "2 adults + 2 children or seniors",
+        "familyPlusThree": "2 adults + 3 children or seniors",
+        "familyPlusFour": "2 adults + 4 children or seniors",
+        "tamarFamily": "2 adults + 2 children",
+        "tamarGroup": "Groups of over 20, per person"
+      },
+      "freeAdmission": {
+        "aquarium": "Free admission for children up to 3 years old with proof of age.",
+        "tamar": "Free admission for children up to 5 years old. Check additional free admission requirements."
+      }
+    },
+    "bookingNotice": "Contact the tour operator directly for pricing, availability, duration, itineraries, and departure location.",
+    "actions": {
+      "tickets": "Check Tickets",
+      "book": "Inquire and Book",
+      "website": "Website",
+      "email": "Email",
+      "contact": "Contact",
+      "extraActivity": "Inquire About Special Activity",
+      "directions": "Get Directions"
+    },
+    "empty": {
+      "title": "No experiences found",
+      "description": "Try searching for another term or selecting a different category.",
+      "reset": "Clear Filters"
+    },
+    "disclaimer": "Experiences are provided by independent operators. Prices, opening hours, itineraries, and availability may change. Boat tours are subject to weather and sea conditions. Contact the provider directly regarding booking, safety, and cancellation policies. Chalés São Mateus provides this information for recommendation purposes."
   }
 }

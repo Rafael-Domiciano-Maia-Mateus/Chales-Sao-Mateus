@@ -1,12 +1,12 @@
 import { useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import { X, MapPin, Navigation, ChevronRight } from 'lucide-react'
-import type { NearbyBusiness } from '../../nearbyBusinesses.config'
+import type { NavigationDestination } from '../../nearbyBusinesses.utils'
 import { getNavigationLinks } from '../../nearbyBusinesses.utils'
 import styles from '../../nearbyBusinesses.module.css'
 
 interface NavigationDialogProps {
-  business: NearbyBusiness | null
+  business: NavigationDestination | null
   onDismiss: () => void
 }
 

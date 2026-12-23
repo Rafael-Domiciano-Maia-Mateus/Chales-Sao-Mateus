@@ -550,5 +550,84 @@
     },
     "addressNotice": "Confirme o número do endereço diretamente com o estabelecimento antes de se deslocar.",
     "disclaimer": "Os horários de funcionamento, serviços, preços e informações de contato podem sofrer alterações, especialmente durante feriados e períodos de alta temporada. Consulte diretamente o estabelecimento. Os serviços e pedidos são de responsabilidade dos respectivos estabelecimentos."
+  },
+  "experiences": {
+    "title": "Experiências",
+    "description": "Descubra novos lugares, explore as belezas naturais de Ubatuba e aproveite momentos inesquecíveis durante sua estadia.",
+    "city": "Ubatuba — SP, Brasil",
+    "searchPlaceholder": "Buscar experiências...",
+    "clearSearch": "Limpar pesquisa",
+    "filtersLabel": "Filtrar experiências",
+    "results_one": "{{count}} experiência encontrada",
+    "results_other": "{{count}} experiências encontradas",
+    "operator": "Responsável",
+    "daily": "Funcionamento diário",
+    "onRequest": "Sob consulta",
+    "filters": {
+      "all": "Todas",
+      "attractions": "Atrações turísticas",
+      "boatTours": "Passeios náuticos",
+      "fishing": "Pescarias"
+    },
+    "categories": {
+      "attractions": "Atração turística",
+      "boatTours": "Passeios náuticos",
+      "fishing": "Pescarias"
+    },
+    "descriptions": {
+      "aquarium": "Conheça a diversidade da vida marinha em uma experiência educativa para toda a família. Explore diferentes ambientes aquáticos e descubra a importância da preservação dos oceanos.",
+      "tamar": "Conheça o trabalho de conservação das tartarugas marinhas e observe de perto esses incríveis animais. Uma experiência que combina natureza, conhecimento e conscientização ambiental.",
+      "albacora": "Explore as belezas do litoral de Ubatuba a bordo da lancha Albacora. Consulte os roteiros disponíveis e descubra uma nova perspectiva da cidade.",
+      "preserva": "Conheça as praias e ilhas de Ubatuba por meio de passeios de barco ou aproveite uma experiência de pesca em meio às belezas do litoral norte paulista."
+    },
+    "highlights": {
+      "penguins": "Pinguinário",
+      "sharksAndRays": "Tubarões e raias",
+      "marineLifeMuseum": "Museu da Vida Marinha",
+      "covered": "Ambiente coberto",
+      "environmentalEducation": "Educação ambiental",
+      "seaTurtles": "Tartarugas marinhas",
+      "caicaraMuseum": "Museu Caiçara",
+      "biologistForADay": "Biólogo por um Dia"
+    },
+    "specialHours": {
+      "title": "Horários especiais",
+      "closed": "Fechado"
+    },
+    "pricing": {
+      "title": "Valores dos ingressos",
+      "updatedAt": "Última atualização: {{date}}",
+      "notice": "Valores de referência sujeitos a alterações. Consulte a bilheteria oficial e as condições para gratuidades e descontos.",
+      "labels": {
+        "full": "Entrada inteira",
+        "half": "Meia-entrada",
+        "familyPlusOne": "2 adultos + 1 criança ou idoso",
+        "familyPlusTwo": "2 adultos + 2 crianças ou idosos",
+        "familyPlusThree": "2 adultos + 3 crianças ou idosos",
+        "familyPlusFour": "2 adultos + 4 crianças ou idosos",
+        "tamarFamily": "2 adultos + 2 crianças",
+        "tamarGroup": "Grupos acima de 20 pessoas, por pessoa"
+      },
+      "freeAdmission": {
+        "aquarium": "Gratuidade para crianças até 3 anos, mediante comprovação de idade.",
+        "tamar": "Gratuidade para crianças até 5 anos. Consulte as condições para outras modalidades de gratuidade."
+      }
+    },
+    "bookingNotice": "Consulte diretamente o responsável para informações sobre valores, disponibilidade, duração, roteiros e ponto de embarque.",
+    "actions": {
+      "tickets": "Consultar ingressos",
+      "book": "Consultar e reservar",
+      "website": "Website",
+      "email": "E-mail",
+      "contact": "Contato",
+      "extraActivity": "Consultar atividade especial",
+      "directions": "Como chegar"
+    },
+    "empty": {
+      "title": "Nenhuma experiência encontrada",
+      "description": "Experimente pesquisar por outro termo ou selecionar uma categoria diferente.",
+      "reset": "Limpar filtros"
+    },
+    "disclaimer": "As experiências são oferecidas por prestadores independentes. Valores, horários, roteiros e disponibilidade podem sofrer alterações. Passeios náuticos estão sujeitos às condições climáticas e marítimas. Consulte diretamente o prestador as condições de contratação, segurança e cancelamento. Os Chalés São Mateus disponibilizam estas informações a título de indicação."
   }
 }

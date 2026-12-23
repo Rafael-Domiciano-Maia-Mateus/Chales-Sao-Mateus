@@ -1,4 +1,8 @@
-import type { NearbyBusiness } from './nearbyBusinesses.config'
+export interface NavigationDestination {
+  name: string
+  address: string
+  navigationAddress?: string
+}
 
 export function normalizeSearch(value: string): string {
   return value
@@ -24,7 +28,7 @@ export function formatTime(time: string, language: string): string {
   }).format(new Date(Date.UTC(2000, 0, 1, hours, minutes)))
 }
 
-export function getNavigationLinks(business: NearbyBusiness) {
+export function getNavigationLinks(business: NavigationDestination) {
   const address = business.navigationAddress ?? business.address
 
   const destination = encodeURIComponent(`${business.name}, ${address}, Ubatuba, São Paulo, Brasil`)
