@@ -483,5 +483,66 @@
       "description": "Em caso de dúvidas, problemas nas instalações ou situações que comprometam a segurança, comunique nossa equipe.",
       "whatsapp": "Entrar em contato pelo WhatsApp"
     }
+  },
+  "nearbyBusinesses": {
+    "title": "Comércios por perto",
+    "description": "Conheça nossas indicações de lugares para comer, fazer compras e aproveitar sua estadia em Ubatuba.",
+    "city": "Ubatuba — SP, Brasil",
+    "searchPlaceholder": "Buscar estabelecimentos...",
+    "clearSearch": "Limpar pesquisa",
+    "filtersLabel": "Filtrar estabelecimentos",
+    "results_one": "{{count}} estabelecimento encontrado",
+    "results_other": "{{count}} estabelecimentos encontrados",
+    "filters": {
+      "all": "Todos",
+      "delivery": "Delivery",
+      "pizza": "Pizzarias",
+      "snacks": "Lanchonetes",
+      "restaurant": "Restaurantes",
+      "supermarket": "Mercados",
+      "pharmacy": "Farmácias"
+    },
+    "categories": {
+      "pizza": "Pizzaria",
+      "snacks": "Lanchonete",
+      "restaurant": "Restaurante",
+      "supermarket": "Supermercado",
+      "pharmacy": "Farmácia"
+    },
+    "descriptions": {
+      "pontoCerto": "Pizzas preparadas em forno a lenha, além de esfihas e opções de restaurante.",
+      "nightLanches": "Lanchonete com opções de consumo no local e pedidos online para entrega.",
+      "santoSabores": "Restaurante com opções de culinária tradicional e japonesa."
+    },
+    "services": {
+      "delivery": "Delivery",
+      "dineIn": "Consumo no local"
+    },
+    "days": {
+      "daily": "Diariamente",
+      "monSat": "Seg. a sáb.",
+      "sun": "Domingo"
+    },
+    "hoursNotes": {
+      "semarRessaca": "Funcionamento 24h, com exceção da madrugada de domingo para segunda-feira. Consulte os horários especiais."
+    },
+    "actions": {
+      "call": "Ligar",
+      "website": "Website",
+      "onlineOrder": "Cardápio e pedidos online",
+      "directions": "Como chegar"
+    },
+    "navigation": {
+      "title": "Como chegar",
+      "description": "Escolha seu aplicativo de navegação preferido.",
+      "close": "Fechar"
+    },
+    "empty": {
+      "title": "Nenhum estabelecimento encontrado",
+      "description": "Experimente buscar por outro nome ou selecionar uma categoria diferente.",
+      "reset": "Limpar filtros"
+    },
+    "addressNotice": "Confirme o número do endereço diretamente com o estabelecimento antes de se deslocar.",
+    "disclaimer": "Os horários de funcionamento, serviços, preços e informações de contato podem sofrer alterações, especialmente durante feriados e períodos de alta temporada. Consulte diretamente o estabelecimento. Os serviços e pedidos são de responsabilidade dos respectivos estabelecimentos."
   }
 }

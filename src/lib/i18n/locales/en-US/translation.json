@@ -483,5 +483,66 @@
       "description": "If you have any questions, experience problems with the facilities or identify a situation that may compromise safety, please contact our team.",
       "whatsapp": "Contact Us via WhatsApp"
     }
+  },
+  "nearbyBusinesses": {
+    "title": "Nearby Businesses",
+    "description": "Explore our recommendations for dining, shopping, and enjoying your stay in Ubatuba.",
+    "city": "Ubatuba — SP, Brazil",
+    "searchPlaceholder": "Search businesses...",
+    "clearSearch": "Clear search",
+    "filtersLabel": "Filter businesses",
+    "results_one": "{{count}} business found",
+    "results_other": "{{count}} businesses found",
+    "filters": {
+      "all": "All",
+      "delivery": "Delivery",
+      "pizza": "Pizzerias",
+      "snacks": "Snack Bars",
+      "restaurant": "Restaurants",
+      "supermarket": "Supermarkets",
+      "pharmacy": "Pharmacies"
+    },
+    "categories": {
+      "pizza": "Pizzeria",
+      "snacks": "Snack Bar",
+      "restaurant": "Restaurant",
+      "supermarket": "Supermarket",
+      "pharmacy": "Pharmacy"
+    },
+    "descriptions": {
+      "pontoCerto": "Wood-fired pizzas, Middle Eastern pastries, and restaurant dishes.",
+      "nightLanches": "Snack bar offering dine-in service and online delivery orders.",
+      "santoSabores": "Restaurant offering traditional and Japanese cuisine."
+    },
+    "services": {
+      "delivery": "Delivery",
+      "dineIn": "Dine-in"
+    },
+    "days": {
+      "daily": "Daily",
+      "monSat": "Mon–Sat",
+      "sun": "Sunday"
+    },
+    "hoursNotes": {
+      "semarRessaca": "Open 24 hours, except overnight from Sunday to Monday. Check for special opening hours."
+    },
+    "actions": {
+      "call": "Call",
+      "website": "Website",
+      "onlineOrder": "Menu and Online Orders",
+      "directions": "Get Directions"
+    },
+    "navigation": {
+      "title": "Get Directions",
+      "description": "Choose your preferred navigation app.",
+      "close": "Close"
+    },
+    "empty": {
+      "title": "No businesses found",
+      "description": "Try searching for another name or selecting a different category.",
+      "reset": "Clear Filters"
+    },
+    "addressNotice": "Confirm the street number directly with the business before traveling.",
+    "disclaimer": "Opening hours, services, prices, and contact information may change, especially during holidays and peak seasons. Please check directly with the business. Services and orders are the responsibility of the respective businesses."
   }
 }
