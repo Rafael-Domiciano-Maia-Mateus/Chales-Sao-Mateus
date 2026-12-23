@@ -255,7 +255,7 @@
     },
     "quiet": {
       "title": "Quiet Entry and Exit",
-      "time": "After {{time}}",
+      "time": "From {{start}} to {{end}}",
       "description": "After this time, please enter and leave quietly, respecting the rest of other guests and our neighbors. Avoid loud conversations and unnecessary noise.",
       "reminder": "The prohibition on sound equipment remains in effect 24 hours a day, regardless of the time."
     },

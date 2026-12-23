@@ -1,6 +1,6 @@
 import { Moon, VolumeX } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
-import { openingHoursConfig } from '../../opening-hours.config'
+import { formatQuietHour, quietHours } from '../../../../config/quiet-hours.config'
 import styles from '../../opening-hours.module.css'
 
 export function QuietAccess() {
@@ -8,10 +8,8 @@ export function QuietAccess() {
 
   const language = i18n.resolvedLanguage || 'pt-BR'
 
-  const time = new Intl.DateTimeFormat(language, {
-    hour: 'numeric',
-    timeZone: 'UTC',
-  }).format(new Date(Date.UTC(2000, 0, 1, openingHoursConfig.quietAccess.startsAt)))
+  const start = formatQuietHour(quietHours.start, language)
+  const end = formatQuietHour(quietHours.end, language)
 
   return (
     <section className={styles.quietCard} aria-labelledby="quiet-access-title">
@@ -23,7 +21,7 @@ export function QuietAccess() {
         <div>
           <h2 id="quiet-access-title">{t('openingHours.quiet.title')}</h2>
 
-          <strong>{t('openingHours.quiet.time', { time })}</strong>
+          <strong>{t('openingHours.quiet.time', { start, end })}</strong>
         </div>
       </div>
 
