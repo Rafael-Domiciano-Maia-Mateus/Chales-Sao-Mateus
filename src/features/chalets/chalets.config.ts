@@ -8,7 +8,7 @@ export const chaletsConfig = {
     { id: 'standard', count: 8, capacity: 4 },
     { id: 'family', count: 2, capacity: 6 },
   ],
-  hero: { id: 'facade', filename: '../../../public/images/destination/beach.webp' },
+  hero: { id: 'facade', filename: 'beach.webp' },
   gallery: [
     { id: 'pool', filename: 'piscina.webp' },
     { id: 'bedroom', filename: 'quarto.webp' },
