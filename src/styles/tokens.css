@@ -1,0 +1,10 @@
+:root {
+  --color-background: #e9e4da;
+  --color-surface: #f5f1e9;
+  --color-text-primary: #183b50;
+  --color-text-secondary: #5f584f;
+  --color-accent: #1d5a80;
+  --color-border: rgba(24, 59, 80, 0.12);
+  --radius: 1.25rem;
+  --shadow: 0 8px 24px rgba(24, 59, 80, 0.14);
+}

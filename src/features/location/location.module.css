@@ -1,0 +1,423 @@
+.page {
+  width: 100%;
+  max-width: 640px;
+  margin-inline: auto;
+  padding: 24px 16px 32px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  color: var(--color-text-primary, #183b50);
+}
+
+/* Header */
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  padding-block: 20px;
+  text-align: center;
+}
+
+.headerIcon {
+  width: 80px;
+  height: 80px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 24px;
+  background: rgba(36, 107, 152, 0.12);
+  color: var(--color-accent, #246b98);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.header p {
+  max-width: 420px;
+  margin: 0;
+
+  color: var(--color-text-secondary, #6e675d);
+  line-height: 1.6;
+}
+
+/* Interactive map */
+
+.mapCard {
+  overflow: hidden;
+
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 24px;
+
+  background: var(--color-surface, #f5f1e9);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.mapWrapper {
+  position: relative;
+  isolation: isolate;
+}
+
+.mapContainer {
+  width: 100%;
+  height: clamp(320px, 65vw, 440px);
+  background: #dce5e3;
+}
+
+.mapSkeleton,
+.mapOverlay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+
+  padding: 24px;
+
+  background: #e1e7e3;
+  color: var(--color-text-primary, #183b50);
+
+  text-align: center;
+}
+
+.mapSkeleton {
+  min-height: 320px;
+  border-radius: 24px;
+}
+
+.mapOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.mapOverlay p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.mapOverlay a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: var(--color-accent, #246b98);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Floating controls */
+
+.mapActions {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 1;
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mapButton {
+  min-width: 48px;
+  min-height: 44px;
+  padding: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 14px;
+
+  background: rgba(250, 249, 245, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+
+  color: #183b50;
+  font-size: 0.8rem;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.mapButton:active {
+  background: #e1e7e3;
+}
+
+/* Custom marker */
+
+.mapMarker {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 6px;
+}
+
+.markerDot {
+  width: 24px;
+  height: 24px;
+
+  border: 4px solid #fff;
+  border-radius: 50%;
+
+  background: #246b98;
+
+  box-shadow:
+    0 0 0 6px rgba(36, 107, 152, 0.2),
+    0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.markerLabel {
+  padding: 9px 14px;
+
+  border-radius: 12px;
+  background: #f5f1e9;
+
+  color: #183b50;
+
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.mapCaption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 14px;
+
+  color: var(--color-text-secondary, #6e675d);
+  font-size: 0.8rem;
+}
+
+.mapCaption svg {
+  flex-shrink: 0;
+}
+
+/* Address */
+
+.addressCard {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  padding: 24px;
+
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 24px;
+
+  background: var(--color-surface, #f5f1e9);
+}
+
+.addressHeader {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.sectionIcon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 14px;
+
+  background: rgba(36, 107, 152, 0.12);
+  color: var(--color-accent, #246b98);
+}
+
+.addressHeader h2 {
+  margin: 0 0 4px;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.addressHeader span {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+.address {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  font-style: normal;
+  font-size: 0.95rem;
+  line-height: 1.6;
+
+  color: var(--color-text-secondary, #6e675d);
+}
+
+.copyButton {
+  min-height: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 14px;
+
+  background: rgba(36, 107, 152, 0.06);
+  color: var(--color-accent, #246b98);
+
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.copyStatus:empty {
+  display: none;
+}
+
+.copyStatus {
+  font-size: 0.8rem;
+  color: #992c26;
+}
+
+/* Navigation apps */
+
+.navigationSection {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.navigationSection h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.navigationSection > p {
+  margin: 0 0 4px;
+
+  font-size: 0.9rem;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+.navigationList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.navigationCard {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 18px;
+
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 20px;
+
+  background: var(--color-surface, #f5f1e9);
+
+  color: inherit;
+  text-decoration: none;
+
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.navigationContent {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.navigationContent strong {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.navigationContent span {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+.chevron {
+  flex-shrink: 0;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+/* Accessibility */
+
+.mapButton:focus-visible,
+.copyButton:focus-visible,
+.navigationCard:focus-visible,
+.mapOverlay a:focus-visible {
+  outline: 3px solid var(--color-accent, #246b98);
+  outline-offset: 4px;
+}
+
+@media (hover: hover) {
+  .navigationCard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  }
+}
+
+@media (max-width: 360px) {
+  .addressCard {
+    padding: 18px;
+  }
+
+  .navigationCard {
+    padding: 14px;
+  }
+
+  .mapContainer {
+    height: 320px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navigationCard {
+    transition: none;
+  }
+
+  .spinner {
+    animation: none;
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "nav": {
+    "location": "Localização",
+    "wifi": "Wi-Fi",
+    "contacts": "Contatos",
+    "hours": "Horários",
+    "beaches": "Praias",
+    "about": "Os Chalés",
+    "experiences": "Experiências",
+    "nearby": "Comércios por perto",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "safety": "Segurança",
+    "smoking": "Fumantes",
+    "quiet": "Silêncio",
+    "rules": "Regras",
+    "transport": "Transporte",
+    "faq": "Perguntas frequentes",
+    "home": "Início"
+  },
+  "short": {
+    "about": "Os Chalés",
+    "rules": "Regras"
+  },
+  "groups": {
+    "stay": "Sua estadia",
+    "info": "Informações importantes",
+    "explore": "Explore Ubatuba"
+  },
+  "a11y": {
+    "menu": "Abrir menu",
+    "search": "Buscar",
+    "close": "Fechar",
+    "bottom": "Navegação principal",
+    "skip": "Pular para o conteúdo",
+    "newTab": "abre em nova aba",
+    "pool": "Piscina e acomodações dos Chalés São Mateus",
+    "beach": "Praia ao pôr do sol com montanhas ao fundo"
+  },
+  "menu": {
+    "title": "Menu",
+    "language": "Idioma"
+  },
+  "search": {
+    "label": "Buscar no guia",
+    "empty": "Nenhum resultado encontrado."
+  },
+  "home": {
+    "subtitle": "Guia de Hospedagem",
+    "quickTitle": "Informações mais buscadas",
+    "quickText": "Encontre rapidamente o que você precisa.",
+    "slow": "Desacelere.",
+    "here": "Você está em Ubatuba.",
+    "infoTitle": "Informações importantes",
+    "infoText": "Para uma estadia tranquila.",
+    "welcomeTitle": "Seja bem-vindo!",
+    "welcome": "Estamos felizes em receber você nos Chalés São Mateus. Preparamos este guia para ajudar você a aproveitar sua estadia em Ubatuba com mais tranquilidade, conforto e praticidade.",
+    "connect": "Conecte-se conosco"
+  },
+  "page": {
+    "soon": "Esta página está em desenvolvimento.",
+    "back": "Voltar ao início",
+    "notFound": "Página não encontrada",
+    "error": "O endereço acessado não existe."
+  },
+  "meta": {
+    "title": "Guia de Hospedagem",
+    "description": "Guia de hospedagem dos Chalés São Mateus em Ubatuba, com informações úteis para os hóspedes."
+  },
+  "wifi": {
+    "title": "Wi-Fi",
+    "description": "Mantenha-se conectado durante sua estadia.",
+    "networks": {
+      "title": "Redes disponíveis",
+      "subtitle": "Rede de hóspedes"
+    },
+    "password": {
+      "title": "Senha para ambas as redes",
+      "copy": "Copiar senha",
+      "copied": "Senha copiada!",
+      "success": "Senha copiada com sucesso.",
+      "error": "Não foi possível copiar. Selecione a senha manualmente."
+    },
+    "instructions": {
+      "title": "Como se conectar",
+      "step1": "Abra as configurações de Wi-Fi do seu dispositivo.",
+      "step2": "Selecione uma das redes disponíveis.",
+      "step3": "Insira a senha e conecte-se."
+    }
+  },
+  "contacts": {
+    "title": "Contatos",
+    "description": "Estamos aqui para ajudar você durante sua estadia.",
+    "list": {
+      "title": "Fale conosco"
+    },
+    "channels": {
+      "phone": "Telefone",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram"
+    },
+    "support": {
+      "title": "Precisa de ajuda?",
+      "description": "Caso tenha alguma dúvida ou precise de assistência durante sua hospedagem, entre em contato com nossa equipe.",
+      "action": "Enviar mensagem"
+    }
+  },
+  "checkIn": {
+    "title": "Check-in",
+    "description": "Tudo o que você precisa saber antes de chegar.",
+    "schedule": {
+      "title": "Horário de check-in",
+      "separator": "às",
+      "description": "O check-in começa às {{start}} para garantir o tempo necessário de limpeza e preparação da sua acomodação."
+    },
+    "alternatives": {
+      "title": "Horários alternativos",
+      "early": {
+        "title": "Chegada antes das {{start}}?",
+        "description": "Consulte nossa equipe antecipadamente para verificar a possibilidade de realizar o check-in mais cedo."
+      },
+      "late": {
+        "title": "Chegada após as {{end}}?",
+        "description": "Entre em contato antecipadamente para verificar a possibilidade de realizar o check-in após o horário estabelecido."
+      },
+      "notice": "Horários alternativos estão sujeitos à disponibilidade e confirmação prévia."
+    },
+    "support": {
+      "action": "Consultar disponibilidade",
+      "message": "Olá! Gostaria de verificar a possibilidade de realizar o check-in em um horário alternativo."
+    }
+  },
+  "checkOut": {
+    "title": "Check-out",
+    "description": "Tudo o que você precisa saber antes de partir.",
+    "schedule": {
+      "title": "Horário limite de check-out",
+      "prefix": "Até as",
+      "description": "Pedimos que respeite o horário de check-out para que possamos realizar a limpeza e preparar a acomodação para os próximos hóspedes."
+    },
+    "warning": {
+      "title": "Aviso importante",
+      "description": "Caso a acomodação não seja desocupada até as {{deadline}}, será cobrada automaticamente uma nova diária.",
+      "reminder": "Respeite o horário de check-out!"
+    },
+    "earlyDeparture": {
+      "title": "Vai sair antes das {{earlyTime}}?",
+      "description": "Pedimos que nos avise antecipadamente pelo WhatsApp para combinarmos a entrega da chave.",
+      "action": "Combinar entrega da chave",
+      "message": "Olá! Vou realizar o check-out antes das {{earlyTime}} e gostaria de combinar a entrega da chave."
+    },
+    "farewell": {
+      "title": "Obrigado pela sua estadia!",
+      "description": "Esperamos receber você novamente em breve. Boa viagem!"
+    }
+  },
+  "rules": {
+    "title": "Regras de hospedagem",
+    "description": "Ajude-nos a manter um ambiente tranquilo, seguro e acolhedor para todos.",
+    "noise": {
+      "title": "É proibido o uso de som",
+      "noExceptions": "24 horas por dia. Sem exceções.",
+      "description": "Não é permitida a reprodução de músicas ou áudios por caixas de som, aparelhos sonoros, celulares ou equipamentos similares em nenhuma dependência dos Chalés São Mateus, independentemente do volume ou horário.",
+      "areas": {
+        "indoor": "Áreas internas e acomodações",
+        "outdoor": "Áreas externas e de convivência",
+        "pool": "Área da piscina"
+      },
+      "reminder": "Esta é uma regra interna da hospedagem. Não abrimos exceções, inclusive durante o período diurno.",
+      "law": {
+        "title": "Lei Municipal nº {{number}}",
+        "subtitle": "Lei do Sossego Público de Ubatuba",
+        "description": "A legislação municipal regulamenta a emissão de ruídos e protege a tranquilidade, o bem-estar da população e o meio ambiente. Suas restrições não se limitam ao período noturno.",
+        "penalties": "Infrações à legislação podem resultar em multas, apreensão de equipamentos sonoros e outras medidas administrativas.",
+        "details": "Entenda a legislação municipal",
+        "article1": "Art. 1º — Estabelece restrições à emissão de sons e ruídos que perturbem a tranquilidade e o sossego público.",
+        "article6": "Art. 6º — Caracteriza como perturbadores os sons que causem incômodo nas situações previstas pela legislação.",
+        "article10": "Art. 10 — Proíbe equipamentos sonoros audíveis do lado externo dos imóveis que causem perturbação.",
+        "article21": "Art. 21 — Estabelece penalidades para infrações relacionadas à propagação irregular de som.",
+        "article23": "Art. 23 — Prevê a responsabilização do proprietário do imóvel e, em estabelecimentos comerciais, também da empresa.",
+        "action": "Consultar legislação oficial"
+      }
+    },
+    "general": {
+      "title": "Regras gerais",
+      "visitors": {
+        "title": "Visitantes",
+        "description": "Não é permitida a entrada de visitantes nas dependências dos chalés."
+      },
+      "occupancy": {
+        "title": "Limite de hóspedes",
+        "description": "Não é permitido exceder o número de hóspedes informado na reserva."
+      },
+      "balls": {
+        "title": "Bolas e similares",
+        "description": "Não é permitida a utilização de bolas e objetos similares nas áreas internas, externas e na piscina."
+      }
+    },
+    "pool": {
+      "title": "Regras da piscina",
+      "food": {
+        "title": "Alimentos e bebidas",
+        "description": "Não é permitido consumir alimentos ou bebidas na área da piscina."
+      },
+      "smoking": {
+        "title": "Proibido fumar",
+        "description": "Não é permitido fumar na área da piscina."
+      },
+      "objects": {
+        "title": "Vidros, latas e objetos cortantes",
+        "description": "É proibido levar copos de vidro, garrafas de vidro, latas ou objetos cortantes para a área da piscina."
+      }
+    },
+    "schedule": {
+      "title": "Entrada e saída",
+      "checkIn": "{{start}} às {{end}}",
+      "checkOut": "Até as {{deadline}}",
+      "notice": "Respeite os horários estabelecidos. O check-out deve ocorrer dentro do prazo para que possamos preparar a acomodação para os próximos hóspedes."
+    },
+    "footer": {
+      "title": "Agradecemos a compreensão!",
+      "description": "O respeito às regras garante uma hospedagem tranquila, segura e agradável para todos."
+    }
+  },
+  "location": {
+    "title": "Localização",
+    "description": "Seu refúgio no litoral norte de São Paulo.",
+    "map": {
+      "title": "Mapa interativo dos Chalés São Mateus",
+      "loading": "Carregando mapa...",
+      "unavailable": "Não foi possível carregar o mapa interativo.",
+      "openExternal": "Abrir no Google Maps",
+      "toggleDimension": "Alternar visualização 2D e 3D",
+      "recenter": "Centralizar nos chalés",
+      "instructions": "Explore a região utilizando os controles do mapa."
+    },
+    "address": {
+      "label": "Nosso endereço",
+      "copy": "Copiar endereço",
+      "copied": "Endereço copiado!",
+      "copyError": "Não foi possível copiar. Selecione o endereço manualmente."
+    },
+    "navigation": {
+      "title": "Como chegar",
+      "description": "Escolha seu aplicativo de navegação preferido.",
+      "open": "Iniciar navegação"
+    }
+  },
+  "openingHours": {
+    "title": "Horários",
+    "description": "Aproveite sua estadia com liberdade e tranquilidade.",
+    "access": {
+      "title": "Acesso livre",
+      "description": "Durante sua estadia, você pode entrar e sair dos Chalés São Mateus a qualquer horário, sem restrições de acesso."
+    },
+    "quiet": {
+      "title": "Entrada e saída em silêncio",
+      "time": "Das {{start}} às {{end}}",
+      "description": "Durante esse período, pedimos que entre e saia em silêncio, respeitando o descanso dos demais hóspedes e da vizinhança. Evite conversas em voz alta e ruídos desnecessários.",
+      "reminder": "A proibição do uso de equipamentos sonoros permanece válida durante as 24 horas do dia, independentemente do horário."
+    },
+    "gate": {
+      "title": "Sempre feche o portão",
+      "warning": "O portão não fecha automaticamente.",
+      "steps": {
+        "pressButton": "Ao entrar ou sair dos chalés, pressione o botão para fechar o portão.",
+        "clearPassage": "Certifique-se de que não há pessoas, veículos ou objetos obstruindo a passagem.",
+        "waitUntilClosed": "Aguarde até que o portão esteja completamente fechado antes de se afastar."
+      },
+      "description": "O fechamento automático do portão é desativado para evitar acidentes. Sua colaboração é essencial para a segurança de todos os hóspedes."
+    },
+    "schedule": {
+      "title": "Entrada e saída da hospedagem",
+      "checkIn": "{{start}} às {{end}}",
+      "checkOut": "Até as {{deadline}}",
+      "details": "Ver detalhes"
+    },
+    "footer": {
+      "title": "Aproveite sua estadia!",
+      "description": "Sua colaboração nos ajuda a manter um ambiente seguro, tranquilo e agradável para todos."
+    }
+  },
+  "quietHours": {
+    "title": "Silêncio",
+    "description": "A tranquilidade também faz parte da sua hospedagem.",
+    "schedule": {
+      "title": "Horário de silêncio",
+      "description": "Durante esse período, pedimos atenção especial ao silêncio, respeitando o descanso dos demais hóspedes e da vizinhança."
+    },
+    "guidelines": {
+      "title": "Durante o horário de silêncio",
+      "conversations": {
+        "title": "Converse em voz baixa",
+        "description": "Evite conversas em voz alta, gritos e outros ruídos que possam perturbar o descanso dos demais hóspedes."
+      },
+      "access": {
+        "title": "Entre e saia em silêncio",
+        "description": "O acesso aos chalés permanece livre durante as 24 horas do dia. Durante o horário de silêncio, entre e saia discretamente, respeitando o descanso de todos."
+      },
+      "vehicles": {
+        "title": "Evite ruídos de veículos",
+        "description": "Evite buzinas, acelerações desnecessárias e outros ruídos de veículos nas dependências dos chalés."
+      },
+      "commonAreas": {
+        "title": "Respeite as áreas comuns",
+        "description": "Evite correr, bater portas, arrastar móveis ou produzir ruídos excessivos nas áreas internas e externas."
+      }
+    },
+    "footer": {
+      "title": "Respeite o descanso de todos",
+      "description": "Agradecemos sua compreensão e colaboração. Pequenas atitudes tornam a hospedagem mais tranquila e agradável para todos."
+    }
+  }
+}

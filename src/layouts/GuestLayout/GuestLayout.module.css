@@ -1,0 +1,19 @@
+.shell {
+  max-width: 65rem;
+  margin: auto;
+  padding: env(safe-area-inset-top) 1rem calc(7rem + env(safe-area-inset-bottom));
+}
+.shell main {
+  display: grid;
+  gap: 2.5rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+.footer {
+  margin-top: 2.5rem;
+  text-align: center;
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+}
+.footer address {
+  font-style: normal;
+}

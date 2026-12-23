@@ -1,0 +1,314 @@
+{
+  "nav": {
+    "location": "Location",
+    "wifi": "Wi-Fi",
+    "contacts": "Contacts",
+    "hours": "Hours",
+    "beaches": "Beaches",
+    "about": "About Our Chalets",
+    "experiences": "Experiences",
+    "nearby": "Nearby Businesses",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "safety": "Safety",
+    "smoking": "Smoking",
+    "quiet": "Quiet Hours",
+    "rules": "House Rules",
+    "transport": "Transportation",
+    "faq": "Frequently Asked Questions",
+    "home": "Home"
+  },
+  "short": {
+    "about": "Our Chalets",
+    "rules": "Rules"
+  },
+  "groups": {
+    "stay": "Your stay",
+    "info": "Important information",
+    "explore": "Explore Ubatuba"
+  },
+  "a11y": {
+    "menu": "Open menu",
+    "search": "Search",
+    "close": "Close",
+    "bottom": "Main navigation",
+    "skip": "Skip to content",
+    "newTab": "opens in a new tab",
+    "pool": "Pool and rooms at Chalés São Mateus",
+    "beach": "Beach at sunset with mountains behind"
+  },
+  "menu": {
+    "title": "Menu",
+    "language": "Language"
+  },
+  "search": {
+    "label": "Search the guide",
+    "empty": "No results found."
+  },
+  "home": {
+    "subtitle": "Guest Guide",
+    "quickTitle": "Most Requested Information",
+    "quickText": "Quickly find everything you need.",
+    "slow": "Slow down.",
+    "here": "You're in Ubatuba.",
+    "infoTitle": "Important Information",
+    "infoText": "For a comfortable and peaceful stay.",
+    "welcomeTitle": "Welcome!",
+    "welcome": "We are delighted to welcome you to Chalés São Mateus. We have prepared this guide to help you enjoy a more comfortable, convenient, and relaxing stay in Ubatuba.",
+    "connect": "Connect With Us"
+  },
+  "page": {
+    "soon": "This page is being developed.",
+    "back": "Back to home",
+    "notFound": "Page not found",
+    "error": "That address does not exist."
+  },
+  "meta": {
+    "title": "Guest Guide",
+    "description": "Guest guide for Chalés São Mateus in Ubatuba, with useful information for guests."
+  },
+  "wifi": {
+    "title": "Wi-Fi",
+    "description": "Stay connected during your stay.",
+    "networks": {
+      "title": "Available networks",
+      "subtitle": "Guest network"
+    },
+    "password": {
+      "title": "Password for both networks",
+      "copy": "Copy password",
+      "copied": "Password copied!",
+      "success": "Password copied successfully.",
+      "error": "Unable to copy. Please select the password manually."
+    },
+    "instructions": {
+      "title": "How to connect",
+      "step1": "Open your device's Wi-Fi settings.",
+      "step2": "Select one of the available networks.",
+      "step3": "Enter the password and connect."
+    }
+  },
+  "contacts": {
+    "title": "Contacts",
+    "description": "We're here to help you throughout your stay.",
+    "list": {
+      "title": "Get in Touch"
+    },
+    "channels": {
+      "phone": "Phone",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram"
+    },
+    "support": {
+      "title": "Need Help?",
+      "description": "If you have any questions or need assistance during your stay, please contact our team.",
+      "action": "Send a Message"
+    }
+  },
+  "checkIn": {
+    "title": "Check-in",
+    "description": "Everything you need to know before arriving.",
+    "schedule": {
+      "title": "Check-in Hours",
+      "separator": "to",
+      "description": "Check-in begins at {{start}} to allow enough time to clean and prepare your accommodation."
+    },
+    "alternatives": {
+      "title": "Alternative Arrival Times",
+      "early": {
+        "title": "Arriving before {{start}}?",
+        "description": "Please contact our team in advance to check availability for an early check-in."
+      },
+      "late": {
+        "title": "Arriving after {{end}}?",
+        "description": "Please contact our team in advance to check whether a late check-in can be arranged."
+      },
+      "notice": "Alternative check-in times are subject to availability and prior confirmation."
+    },
+    "support": {
+      "action": "Check Availability",
+      "message": "Hello! I would like to check whether an alternative check-in time can be arranged."
+    }
+  },
+  "checkOut": {
+    "title": "Check-out",
+    "description": "Everything you need to know before leaving.",
+    "schedule": {
+      "title": "Check-out Deadline",
+      "prefix": "By",
+      "description": "Please respect the check-out time so we can clean and prepare the accommodation for our next guests."
+    },
+    "warning": {
+      "title": "Important Notice",
+      "description": "Failure to vacate the accommodation by {{deadline}} will automatically result in an additional night's charge.",
+      "reminder": "Please respect the check-out time."
+    },
+    "earlyDeparture": {
+      "title": "Leaving before {{earlyTime}}?",
+      "description": "Please notify us in advance via WhatsApp so we can arrange the key handover.",
+      "action": "Arrange Key Handover",
+      "message": "Hello! I will be checking out before {{earlyTime}} and would like to arrange the key handover."
+    },
+    "farewell": {
+      "title": "Thank you for staying with us!",
+      "description": "We hope to welcome you back soon. Have a safe trip!"
+    }
+  },
+  "rules": {
+    "title": "House Rules",
+    "description": "Help us maintain a peaceful, safe and welcoming environment for everyone.",
+    "noise": {
+      "title": "Sound Equipment Is Prohibited",
+      "noExceptions": "24 hours a day. No exceptions.",
+      "description": "Playing music or audio through speakers, sound systems, mobile phones or similar devices is prohibited throughout Chalés São Mateus, regardless of volume or time of day.",
+      "areas": {
+        "indoor": "Indoor areas and accommodations",
+        "outdoor": "Outdoor and common areas",
+        "pool": "Swimming pool area"
+      },
+      "reminder": "This is an internal property rule. No exceptions are made, including during daytime hours.",
+      "law": {
+        "title": "Municipal Law No. {{number}}",
+        "subtitle": "Ubatuba Public Peace Law",
+        "description": "Municipal legislation regulates noise emissions and protects public peace, community well-being and the environment. Its restrictions are not limited to nighttime hours.",
+        "penalties": "Violations of municipal legislation may result in fines, seizure of sound equipment and other administrative measures.",
+        "details": "Learn More About Municipal Legislation",
+        "article1": "Article 1 — Establishes restrictions on sounds and noise that disturb public peace and tranquility.",
+        "article6": "Article 6 — Defines disturbing noise under the circumstances specified by the legislation.",
+        "article10": "Article 10 — Prohibits sound equipment audible outside buildings when it causes disturbances.",
+        "article21": "Article 21 — Establishes penalties for violations involving unlawful sound emissions.",
+        "article23": "Article 23 — Provides for liability of property owners and, in commercial establishments, the business operating on the premises.",
+        "action": "Read the Official Legislation"
+      }
+    },
+    "general": {
+      "title": "General Rules",
+      "visitors": {
+        "title": "No Visitors",
+        "description": "Visitors are not permitted on the property."
+      },
+      "occupancy": {
+        "title": "Guest Limit",
+        "description": "Do not exceed the number of guests specified in your reservation."
+      },
+      "balls": {
+        "title": "Balls and Similar Items",
+        "description": "Balls and similar recreational items are not permitted in indoor areas, outdoor areas or the swimming pool."
+      }
+    },
+    "pool": {
+      "title": "Swimming Pool Rules",
+      "food": {
+        "title": "Food and Beverages",
+        "description": "Food and beverages may not be consumed in the swimming pool area."
+      },
+      "smoking": {
+        "title": "No Smoking",
+        "description": "Smoking is prohibited in the swimming pool area."
+      },
+      "objects": {
+        "title": "Glass, Cans and Sharp Objects",
+        "description": "Glass cups, glass bottles, cans and sharp objects are prohibited in the swimming pool area."
+      }
+    },
+    "schedule": {
+      "title": "Arrival and Departure",
+      "checkIn": "{{start}} to {{end}}",
+      "checkOut": "By {{deadline}}",
+      "notice": "Please respect the established arrival and departure times. Timely check-out allows us to prepare the accommodation for our next guests."
+    },
+    "footer": {
+      "title": "Thank You for Your Cooperation!",
+      "description": "Respecting these rules ensures a peaceful, safe and pleasant stay for everyone."
+    }
+  },
+  "location": {
+    "title": "Location",
+    "description": "Your getaway on the northern coast of São Paulo.",
+    "map": {
+      "title": "Interactive map of Chalés São Mateus",
+      "loading": "Loading map...",
+      "unavailable": "The interactive map could not be loaded.",
+      "openExternal": "Open in Google Maps",
+      "toggleDimension": "Switch between 2D and 3D views",
+      "recenter": "Center map on the property",
+      "instructions": "Explore the area using the map controls."
+    },
+    "address": {
+      "label": "Our address",
+      "copy": "Copy address",
+      "copied": "Address copied!",
+      "copyError": "Unable to copy. Please select the address manually."
+    },
+    "navigation": {
+      "title": "Getting Here",
+      "description": "Choose your preferred navigation app.",
+      "open": "Start navigation"
+    }
+  },
+  "openingHours": {
+    "title": "Access Hours",
+    "description": "Enjoy your stay with freedom and peace of mind.",
+    "access": {
+      "title": "Unrestricted Access",
+      "description": "During your stay, you may enter and leave Chalés São Mateus at any time, without access restrictions."
+    },
+    "quiet": {
+      "title": "Quiet Entry and Exit",
+      "time": "After {{time}}",
+      "description": "After this time, please enter and leave quietly, respecting the rest of other guests and our neighbors. Avoid loud conversations and unnecessary noise.",
+      "reminder": "The prohibition on sound equipment remains in effect 24 hours a day, regardless of the time."
+    },
+    "gate": {
+      "title": "Always Close the Gate",
+      "warning": "The gate does not close automatically.",
+      "steps": {
+        "pressButton": "When entering or leaving the property, press the button to close the gate.",
+        "clearPassage": "Make sure no people, vehicles or objects are obstructing the passage.",
+        "waitUntilClosed": "Wait until the gate is completely closed before leaving the area."
+      },
+      "description": "Automatic gate closing is disabled to prevent accidents. Your cooperation is essential for the safety of all guests."
+    },
+    "schedule": {
+      "title": "Arrival and Departure",
+      "checkIn": "{{start}} to {{end}}",
+      "checkOut": "By {{deadline}}",
+      "details": "View details"
+    },
+    "footer": {
+      "title": "Enjoy Your Stay!",
+      "description": "Your cooperation helps us maintain a safe, peaceful and pleasant environment for everyone."
+    }
+  },
+  "quietHours": {
+    "title": "Quiet Hours",
+    "description": "Peace and relaxation are part of your stay.",
+    "schedule": {
+      "title": "Quiet Hours",
+      "description": "During these hours, please keep noise to a minimum and respect the rest of other guests and our neighbors."
+    },
+    "guidelines": {
+      "title": "During Quiet Hours",
+      "conversations": {
+        "title": "Keep Conversations Quiet",
+        "description": "Avoid loud conversations, shouting and other noises that may disturb other guests."
+      },
+      "access": {
+        "title": "Enter and Leave Quietly",
+        "description": "Access to the property remains available 24 hours a day. During quiet hours, please enter and leave discreetly, respecting everyone's rest."
+      },
+      "vehicles": {
+        "title": "Avoid Vehicle Noise",
+        "description": "Avoid honking, unnecessary engine revving and other vehicle noise on the property."
+      },
+      "commonAreas": {
+        "title": "Respect Shared Areas",
+        "description": "Avoid running, slamming doors, dragging furniture or making excessive noise in indoor and outdoor areas."
+      }
+    },
+    "footer": {
+      "title": "Respect Everyone's Rest",
+      "description": "Thank you for your understanding and cooperation. Small gestures make everyone's stay more peaceful and enjoyable."
+    }
+  }
+}

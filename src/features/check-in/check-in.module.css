@@ -1,0 +1,286 @@
+.page {
+  width: 100%;
+  max-width: 640px;
+  margin-inline: auto;
+  padding: 24px 16px 32px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+
+  color: var(--color-text-primary, #183b50);
+}
+
+/* Header */
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  padding-block: 20px;
+  text-align: center;
+}
+
+.headerIcon {
+  width: 80px;
+  height: 80px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 24px;
+  background: rgba(36, 107, 152, 0.12);
+  color: var(--color-accent, #246b98);
+}
+
+.header h1 {
+  margin: 0;
+
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.header p {
+  max-width: 420px;
+  margin: 0;
+
+  color: var(--color-text-secondary, #6e675d);
+  line-height: 1.6;
+}
+
+/* Schedule */
+
+.scheduleCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+
+  padding: 28px 20px;
+
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 24px;
+
+  background: var(--color-surface, #f5f1e9);
+  text-align: center;
+}
+
+.scheduleIcon {
+  color: var(--color-accent, #246b98);
+}
+
+.scheduleCard h2 {
+  margin: 0;
+
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+.scheduleTime {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  font-size: clamp(1.5rem, 6vw, 2.25rem);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.04em;
+}
+
+.scheduleTime time {
+  white-space: nowrap;
+}
+
+.scheduleTime span {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+
+  background: var(--color-border, #d8d4cc);
+}
+
+.scheduleCard p {
+  max-width: 440px;
+  margin: 0;
+
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+/* Alternative arrival times */
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section > h2 {
+  margin: 0;
+
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.alternativeList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.alternativeCard {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  padding: 20px;
+
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 20px;
+
+  background: var(--color-surface, #f5f1e9);
+}
+
+.alternativeHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.alternativeIcon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 14px;
+  background: rgba(36, 107, 152, 0.12);
+  color: var(--color-accent, #246b98);
+}
+
+.alternativeHeader h3 {
+  margin: 0;
+
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.alternativeCard p {
+  margin: 0;
+
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+/* Availability notice */
+
+.notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  padding: 4px;
+}
+
+.notice svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+
+  color: var(--color-accent, #246b98);
+}
+
+.notice p {
+  margin: 0;
+
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+/* Support */
+
+.supportSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.supportButton {
+  width: 100%;
+  min-height: 50px;
+  padding: 14px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border-radius: 14px;
+
+  background: var(--color-accent, #246b98);
+  color: #fff;
+
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+
+  transition:
+    opacity 180ms ease,
+    transform 180ms ease;
+}
+
+.supportButton svg {
+  flex-shrink: 0;
+}
+
+.supportButton:active {
+  transform: scale(0.98);
+}
+
+.supportButton:focus-visible {
+  outline: 3px solid var(--color-accent, #246b98);
+  outline-offset: 4px;
+}
+
+@media (hover: hover) {
+  .supportButton:hover {
+    opacity: 0.9;
+  }
+}
+
+@media (max-width: 360px) {
+  .scheduleCard,
+  .alternativeCard {
+    padding: 16px;
+  }
+
+  .scheduleTime {
+    gap: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .supportButton {
+    transition: none;
+  }
+
+  .supportButton:active {
+    transform: none;
+  }
+}

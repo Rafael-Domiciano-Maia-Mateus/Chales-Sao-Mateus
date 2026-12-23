@@ -1,0 +1,321 @@
+.page {
+  width: 100%;
+  max-width: 640px;
+  margin-inline: auto;
+  padding: 24px 16px 32px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+
+  color: var(--color-text-primary, #183b50);
+}
+
+/* Header */
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  padding-block: 20px;
+  text-align: center;
+}
+
+.headerIcon {
+  width: 80px;
+  height: 80px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 24px;
+  background: rgba(36, 107, 152, 0.12);
+  color: var(--color-accent, #246b98);
+}
+
+.header h1 {
+  margin: 0;
+
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.header p {
+  max-width: 420px;
+  margin: 0;
+
+  color: var(--color-text-secondary, #6e675d);
+  line-height: 1.6;
+}
+
+/* Check-out schedule */
+
+.scheduleCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+
+  padding: 28px 20px;
+
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 24px;
+
+  background: var(--color-surface, #f5f1e9);
+  text-align: center;
+}
+
+.scheduleIcon {
+  color: var(--color-accent, #246b98);
+}
+
+.scheduleCard h2 {
+  margin: 0;
+
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+.scheduleTime {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  font-size: clamp(1.8rem, 7vw, 2.75rem);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.04em;
+}
+
+.scheduleTime span {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.scheduleTime time {
+  white-space: nowrap;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+
+  background: var(--color-border, #d8d4cc);
+}
+
+.scheduleCard p {
+  max-width: 440px;
+  margin: 0;
+
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+/* Late check-out warning */
+
+.warningCard {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  padding: 24px;
+
+  border: 1px solid #d6b49d;
+  border-radius: 20px;
+
+  background: #f6e9df;
+  color: #805337;
+}
+
+.warningHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #8b4522;
+}
+
+.warningHeader svg {
+  flex-shrink: 0;
+}
+
+.warningHeader h2 {
+  margin: 0;
+
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.warningCard p {
+  margin: 0;
+
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.warningCard strong {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #8b4522;
+}
+
+/* Early departure */
+
+.earlyDepartureCard {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  padding: 24px;
+
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 24px;
+
+  background: var(--color-surface, #f5f1e9);
+}
+
+.earlyDepartureHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sectionIcon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 14px;
+  background: rgba(36, 107, 152, 0.12);
+  color: var(--color-accent, #246b98);
+}
+
+.earlyDepartureHeader h2 {
+  margin: 0;
+
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.earlyDepartureCard p {
+  margin: 0;
+
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+/* Contact button */
+
+.contactButton {
+  width: 100%;
+  min-height: 50px;
+  padding: 14px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border-radius: 14px;
+
+  background: var(--color-accent, #246b98);
+  color: #fff;
+
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+
+  transition:
+    opacity 180ms ease,
+    transform 180ms ease;
+}
+
+.contactButton svg {
+  flex-shrink: 0;
+}
+
+.contactButton:active {
+  transform: scale(0.98);
+}
+
+.contactButton:focus-visible {
+  outline: 3px solid var(--color-accent, #246b98);
+  outline-offset: 4px;
+}
+
+/* Farewell */
+
+.farewellSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  padding: 20px 12px;
+
+  text-align: center;
+}
+
+.farewellIcon {
+  color: var(--color-accent, #246b98);
+}
+
+.farewellSection h2 {
+  margin: 0;
+
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.farewellSection p {
+  max-width: 400px;
+  margin: 0;
+
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+/* Responsive and accessibility */
+
+@media (hover: hover) {
+  .contactButton:hover {
+    opacity: 0.9;
+  }
+}
+
+@media (max-width: 360px) {
+  .scheduleCard,
+  .warningCard,
+  .earlyDepartureCard {
+    padding: 18px;
+  }
+
+  .contactButton {
+    padding-inline: 12px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contactButton {
+    transition: none;
+  }
+
+  .contactButton:active {
+    transform: none;
+  }
+}

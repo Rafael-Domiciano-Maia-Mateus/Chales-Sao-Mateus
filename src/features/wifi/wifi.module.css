@@ -1,0 +1,221 @@
+.page {
+  width: 100%;
+  max-width: 640px;
+  margin-inline: auto;
+  padding: 24px 16px 32px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+
+  color: var(--color-text-primary, #183b50);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding-block: 20px;
+  text-align: center;
+}
+
+.headerIcon {
+  width: 80px;
+  height: 80px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 24px;
+  background: rgba(36, 107, 152, 0.12);
+  color: var(--color-accent, #246b98);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.header p {
+  margin: 0;
+  color: var(--color-text-secondary, #6e675d);
+  line-height: 1.6;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.section h2,
+.passwordCard h2 {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.networkList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  background: var(--color-surface, #f5f1e9);
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 20px;
+}
+
+.networkItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px;
+}
+
+.networkItem + .networkItem {
+  border-top: 1px solid var(--color-border, #d8d4cc);
+}
+
+.networkIcon {
+  flex-shrink: 0;
+  color: var(--color-accent, #246b98);
+}
+
+.networkInfo {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.networkInfo strong {
+  font-size: 1rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.networkInfo span {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+.passwordCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+
+  padding: 24px;
+  text-align: center;
+
+  background: var(--color-surface, #f5f1e9);
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 24px;
+}
+
+.passwordCard h2 {
+  color: var(--color-text-secondary, #6e675d);
+  font-size: 0.9rem;
+}
+
+.password {
+  font-size: clamp(1.6rem, 7vw, 2.25rem);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  font-variant-numeric: tabular-nums;
+  user-select: all;
+}
+
+.copyButton {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: var(--color-accent, #246b98);
+  color: #fff;
+
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition:
+    opacity 180ms ease,
+    transform 180ms ease;
+}
+
+.copyButton:hover {
+  opacity: 0.9;
+}
+
+.copyButton:active {
+  transform: scale(0.98);
+}
+
+.copyButton:focus-visible {
+  outline: 3px solid var(--color-accent, #246b98);
+  outline-offset: 4px;
+}
+
+.feedback {
+  min-height: 1.2em;
+  font-size: 0.8rem;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+.instructions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.instructions li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.instructions p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.stepNumber {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+  background: rgba(36, 107, 152, 0.12);
+  color: var(--color-accent, #246b98);
+
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .copyButton {
+    transition: none;
+  }
+}

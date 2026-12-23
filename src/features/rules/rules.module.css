@@ -1,0 +1,466 @@
+.page {
+  width: 100%;
+  max-width: 640px;
+  margin-inline: auto;
+  padding: 24px 16px 32px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+
+  color: var(--color-text-primary, #183b50);
+}
+
+/* Header */
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  padding-block: 20px;
+  text-align: center;
+}
+
+.headerIcon {
+  width: 80px;
+  height: 80px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 24px;
+  background: rgba(36, 107, 152, 0.12);
+  color: var(--color-accent, #246b98);
+}
+
+.header h1 {
+  margin: 0;
+
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.header p {
+  max-width: 420px;
+  margin: 0;
+
+  color: var(--color-text-secondary, #6e675d);
+  line-height: 1.6;
+}
+
+/* Noise policy */
+
+.noiseCard {
+  --noise-primary: #992c26;
+  --noise-secondary: #803f37;
+  --noise-border: #d5aaa2;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  padding: 24px;
+
+  border: 1px solid var(--noise-border);
+  border-radius: 24px;
+
+  background: #f7e6e2;
+  color: var(--noise-secondary);
+}
+
+.noiseHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  text-align: center;
+  color: var(--noise-primary);
+}
+
+.noiseIcon {
+  width: 84px;
+  height: 84px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 24px;
+  background: #eed1cb;
+  color: #ad342e;
+}
+
+.noiseHeader h2 {
+  margin: 0;
+
+  font-size: clamp(1.5rem, 6vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.noiseHeader strong {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.noiseDivider {
+  width: 100%;
+  height: 1px;
+
+  background: var(--noise-border);
+}
+
+.noiseCard p {
+  margin: 0;
+
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+.noiseAreas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.noiseAreas li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.noiseAreas svg {
+  flex-shrink: 0;
+  color: var(--noise-primary);
+}
+
+.noiseReminder {
+  font-weight: 600;
+  color: var(--noise-primary);
+}
+
+/* Legislation */
+
+.legislationCard {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  padding: 20px;
+
+  border-radius: 18px;
+
+  background: var(--color-surface, #f5f1e9);
+  color: var(--color-text-primary, #183b50);
+}
+
+.legislationHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.legislationHeader > svg {
+  flex-shrink: 0;
+}
+
+.legislationHeader h3 {
+  margin: 0 0 4px;
+
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.legislationHeader span {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+.legislationCard p {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+.legislationCard .penaltyNotice {
+  color: #992c26;
+  font-weight: 600;
+}
+
+/* Expandable legal information */
+
+.lawDetails {
+  padding-block: 12px;
+
+  border-top: 1px solid var(--color-border, #d8d4cc);
+  border-bottom: 1px solid var(--color-border, #d8d4cc);
+}
+
+.lawDetails summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  min-height: 44px;
+
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.lawDetails summary::-webkit-details-marker {
+  display: none;
+}
+
+.lawDetails summary svg {
+  flex-shrink: 0;
+  transition: transform 180ms ease;
+}
+
+.lawDetails[open] summary svg {
+  transform: rotate(180deg);
+}
+
+.articleList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  padding-top: 12px;
+}
+
+.lawLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  min-height: 44px;
+
+  color: var(--color-accent, #246b98);
+
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.lawLink svg {
+  flex-shrink: 0;
+}
+
+.lawLink:hover {
+  text-decoration: underline;
+}
+
+/* General sections */
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.section > h2 {
+  margin: 0;
+
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.ruleList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Rule cards */
+
+.ruleCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+
+  padding: 20px;
+
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 20px;
+
+  background: var(--color-surface, #f5f1e9);
+}
+
+.ruleIcon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 14px;
+  background: #eee0d5;
+  color: #95603d;
+}
+
+.ruleContent {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ruleContent h3 {
+  margin: 0;
+
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.ruleContent p {
+  margin: 0;
+
+  color: var(--color-text-secondary, #6e675d);
+
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* Stay schedule */
+
+.scheduleGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.scheduleCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  padding: 20px 12px;
+
+  border: 1px solid var(--color-border, #d8d4cc);
+  border-radius: 20px;
+
+  background: var(--color-surface, #f5f1e9);
+  text-align: center;
+}
+
+.scheduleCard svg {
+  color: var(--color-accent, #246b98);
+}
+
+.scheduleCard h3 {
+  margin: 0;
+
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-text-secondary, #6e675d);
+}
+
+.scheduleCard strong {
+  font-size: clamp(0.9rem, 3.5vw, 1.2rem);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.scheduleNotice {
+  margin: 0;
+
+  color: var(--color-text-secondary, #6e675d);
+
+  font-size: 0.85rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Footer */
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  padding: 24px 12px;
+  text-align: center;
+}
+
+.footer svg {
+  color: var(--color-accent, #246b98);
+}
+
+.footer h2 {
+  margin: 0;
+
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.footer p {
+  max-width: 400px;
+  margin: 0;
+
+  color: var(--color-text-secondary, #6e675d);
+
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* Accessibility */
+
+.lawLink:focus-visible,
+.lawDetails summary:focus-visible {
+  outline: 3px solid var(--color-accent, #246b98);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+/* Responsive */
+
+@media (max-width: 360px) {
+  .noiseCard {
+    padding: 18px;
+  }
+
+  .legislationCard,
+  .ruleCard {
+    padding: 14px;
+  }
+
+  .ruleIcon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .scheduleGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lawDetails summary svg {
+    transition: none;
+  }
+}

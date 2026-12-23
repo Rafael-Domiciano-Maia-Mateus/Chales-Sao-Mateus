@@ -1,0 +1,20 @@
+export const paths = {
+  home: '/',
+  location: '/location',
+  wifi: '/wifi',
+  contacts: '/contacts',
+  hours: '/hours',
+  beaches: '/beaches',
+  about: '/about',
+  experiences: '/experiences',
+  nearby: '/nearby-businesses',
+  checkIn: '/check-in',
+  checkOut: '/check-out',
+  safety: '/safety',
+  smoking: '/smoking',
+  quiet: '/quiet-hours',
+  rules: '/rules',
+  transport: '/transportation',
+  faq: '/faq',
+} as const
+export type RouteKey = keyof typeof paths
