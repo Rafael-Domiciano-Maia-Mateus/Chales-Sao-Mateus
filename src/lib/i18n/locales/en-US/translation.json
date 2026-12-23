@@ -486,6 +486,12 @@
   },
   "nearbyBusinesses": {
     "title": "Nearby Businesses",
+    "deliveryNotice": {
+      "title": "Ordering Delivery?",
+      "description": "When placing a delivery order, please notify us via WhatsApp and provide your chalet number and the name of the business you ordered from.",
+      "reason": "As we have 10 chalets, we may not always be able to identify the recipient by name alone. This allows us to notify you as soon as your order arrives.",
+      "action": "Notify Us About My Order"
+    },
     "description": "Explore our recommendations for dining, shopping, and enjoying your stay in Ubatuba.",
     "city": "Ubatuba — SP, Brazil",
     "searchPlaceholder": "Search businesses...",

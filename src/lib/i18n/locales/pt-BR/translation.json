@@ -486,6 +486,12 @@
   },
   "nearbyBusinesses": {
     "title": "Comércios por perto",
+    "deliveryNotice": {
+      "title": "Vai pedir delivery?",
+      "description": "Ao realizar um pedido de delivery, solicitamos que nos informe pelo WhatsApp, indicando o número do seu chalé e o estabelecimento em que realizou o pedido.",
+      "reason": "Como contamos com 10 chalés, nem sempre é possível identificar o destinatário apenas pelo nome. Dessa forma, poderemos avisá-lo assim que seu pedido chegar.",
+      "action": "Avisar sobre meu pedido"
+    },
     "description": "Conheça nossas indicações de lugares para comer, fazer compras e aproveitar sua estadia em Ubatuba.",
     "city": "Ubatuba — SP, Brasil",
     "searchPlaceholder": "Buscar estabelecimentos...",

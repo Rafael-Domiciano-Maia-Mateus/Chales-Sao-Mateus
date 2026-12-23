@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { SearchX, Info } from 'lucide-react'
 import { BusinessCard } from '../../features/nearby-businesses/components/BusinessCard/BusinessCard'
 import { BusinessFilters } from '../../features/nearby-businesses/components/BusinessFilters/BusinessFilters'
 import { NavigationDialog } from '../../features/nearby-businesses/components/NavigationDialog/NavigationDialog'
@@ -10,7 +9,9 @@ import {
   type BusinessFilter,
 } from '../../features/nearby-businesses/nearbyBusinesses.config'
 import { normalizeSearch } from '../../features/nearby-businesses/nearbyBusinesses.utils'
+import { SearchX, Info, Truck, MessageCircle } from 'lucide-react'
 import styles from '../../features/nearby-businesses/nearbyBusinesses.module.css'
+import { business } from '../../config/business.config'
 
 export function NearbyBusinesses() {
   const { t } = useTranslation()
@@ -55,6 +56,28 @@ export function NearbyBusinesses() {
         <h1>{t('nearbyBusinesses.title')}</h1>
         <p>{t('nearbyBusinesses.description')}</p>
       </header>
+
+      <aside className={styles.deliveryNotice} aria-labelledby="delivery-notice-title">
+        <div className={styles.deliveryNoticeHeader}>
+          <Truck size={24} aria-hidden="true" />
+
+          <h2 id="delivery-notice-title">{t('nearbyBusinesses.deliveryNotice.title')}</h2>
+        </div>
+
+        <p>{t('nearbyBusinesses.deliveryNotice.description')}</p>
+
+        <p>{t('nearbyBusinesses.deliveryNotice.reason')}</p>
+
+        <a
+          className={styles.deliveryNoticeAction}
+          href={business.phone.whatsapp}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <MessageCircle size={18} aria-hidden="true" />
+          {t('nearbyBusinesses.deliveryNotice.action')}
+        </a>
+      </aside>
 
       <BusinessFilters
         search={search}
