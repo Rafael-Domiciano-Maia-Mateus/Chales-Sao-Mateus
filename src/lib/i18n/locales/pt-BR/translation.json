@@ -5,7 +5,7 @@
     "contacts": "Contatos",
     "hours": "Horários",
     "beaches": "Praias",
-    "about": "Os Chalés",
+    "about": "Chalés",
     "experiences": "Experiências",
     "nearby": "Comércios por perto",
     "checkIn": "Check-in",
@@ -19,7 +19,7 @@
     "home": "Início"
   },
   "short": {
-    "about": "Os Chalés",
+    "about": "Chalés",
     "rules": "Regras"
   },
   "groups": {
@@ -629,5 +629,77 @@
       "reset": "Limpar filtros"
     },
     "disclaimer": "As experiências são oferecidas por prestadores independentes. Valores, horários, roteiros e disponibilidade podem sofrer alterações. Passeios náuticos estão sujeitos às condições climáticas e marítimas. Consulte diretamente o prestador as condições de contratação, segurança e cancelamento. Os Chalés São Mateus disponibilizam estas informações a título de indicação."
+  },
+  "chalets": {
+    "hero": {
+      "location": "Barra Seca · Ubatuba, SP",
+      "description": "Um ambiente familiar e acolhedor para aproveitar Ubatuba com conforto, tranquilidade e privacidade."
+    },
+    "accommodations": {
+      "title": "Nossas acomodações",
+      "unitLabel": "chalés",
+      "capacity": "Até {{capacity}} pessoas",
+      "description": "Acomodações independentes, todas com ar-condicionado, cozinha completa e churrasqueira individual."
+    },
+    "amenities": {
+      "title": "Nossa infraestrutura",
+      "items": {
+        "airConditioning": {
+          "title": "Ar-condicionado",
+          "description": "Conforto térmico em todos os chalés."
+        },
+        "kitchen": {
+          "title": "Cozinha completa",
+          "description": "Autonomia para preparar suas refeições."
+        },
+        "barbecue": {
+          "title": "Churrasqueira individual",
+          "description": "Uma churrasqueira exclusiva por chalé."
+        },
+        "parking": {
+          "title": "Estacionamento",
+          "description": "Comodidade para os hóspedes que viajam de carro."
+        },
+        "pool": {
+          "title": "Piscina",
+          "description": "Disponível diariamente, das {{start}} às {{end}}."
+        },
+        "wifi": {
+          "title": "Wi-Fi",
+          "description": "Conexão à internet durante a hospedagem."
+        },
+        "monitoring": {
+          "title": "Monitoramento 24h",
+          "description": "Câmeras em toda a área externa dos chalés."
+        }
+      }
+    },
+    "gallery": {
+      "title": "Conheça nossos espaços",
+      "unavailable": "Foto indisponível",
+      "previous": "Foto anterior",
+      "next": "Próxima foto",
+      "open": "Ampliar foto: {{photo}}",
+      "close": "Fechar galeria"
+    },
+    "photos": {
+      "facade": "Fachada dos Chalés São Mateus",
+      "pool": "Área da piscina",
+      "exterior": "Área externa",
+      "interior": "Interior das acomodações",
+      "bedroom": "Quarto",
+      "kitchen": "Cozinha",
+      "barbecue": "Churrasqueira individual"
+    },
+    "location": {
+      "title": "Nossa localização",
+      "description": "Estamos na Barra Seca, em Ubatuba, no litoral norte de São Paulo.",
+      "action": "Ver localização"
+    },
+    "support": {
+      "title": "Sinta-se em casa!",
+      "description": "Desejamos uma estadia confortável e tranquila. Estamos à disposição caso precise de ajuda.",
+      "action": "Fale conosco pelo WhatsApp"
+    }
   }
 }

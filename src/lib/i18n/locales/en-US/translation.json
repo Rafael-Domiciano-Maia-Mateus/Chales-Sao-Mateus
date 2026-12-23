@@ -5,7 +5,7 @@
     "contacts": "Contacts",
     "hours": "Hours",
     "beaches": "Beaches",
-    "about": "About Our Chalets",
+    "about": "About",
     "experiences": "Experiences",
     "nearby": "Nearby Businesses",
     "checkIn": "Check-in",
@@ -19,7 +19,7 @@
     "home": "Home"
   },
   "short": {
-    "about": "Our Chalets",
+    "about": "About",
     "rules": "Rules"
   },
   "groups": {
@@ -629,5 +629,77 @@
       "reset": "Clear Filters"
     },
     "disclaimer": "Experiences are provided by independent operators. Prices, opening hours, itineraries, and availability may change. Boat tours are subject to weather and sea conditions. Contact the provider directly regarding booking, safety, and cancellation policies. Chalés São Mateus provides this information for recommendation purposes."
+  },
+  "chalets": {
+    "hero": {
+      "location": "Barra Seca · Ubatuba, Brazil",
+      "description": "A welcoming, family-friendly place to enjoy Ubatuba in comfort, peace, and privacy."
+    },
+    "accommodations": {
+      "title": "Our accommodations",
+      "unitLabel": "chalets",
+      "capacity": "Up to {{capacity}} guests",
+      "description": "Independent accommodations, each with air conditioning, a fully equipped kitchen, and a private barbecue grill."
+    },
+    "amenities": {
+      "title": "Our amenities",
+      "items": {
+        "airConditioning": {
+          "title": "Air conditioning",
+          "description": "Stay comfortable in every chalet."
+        },
+        "kitchen": {
+          "title": "Fully equipped kitchen",
+          "description": "Prepare your own meals at your convenience."
+        },
+        "barbecue": {
+          "title": "Private barbecue grill",
+          "description": "A dedicated grill for each chalet."
+        },
+        "parking": {
+          "title": "Parking",
+          "description": "Convenient for guests traveling by car."
+        },
+        "pool": {
+          "title": "Swimming pool",
+          "description": "Available daily from {{start}} to {{end}}."
+        },
+        "wifi": {
+          "title": "Wi-Fi",
+          "description": "Internet access during your stay."
+        },
+        "monitoring": {
+          "title": "24-hour video monitoring",
+          "description": "Security cameras throughout the outdoor areas."
+        }
+      }
+    },
+    "gallery": {
+      "title": "Explore our spaces",
+      "unavailable": "Photo unavailable",
+      "previous": "Previous photo",
+      "next": "Next photo",
+      "open": "Enlarge photo: {{photo}}",
+      "close": "Close gallery"
+    },
+    "photos": {
+      "facade": "Chalés São Mateus exterior",
+      "pool": "Pool area",
+      "exterior": "Outdoor area",
+      "interior": "Chalet interior",
+      "bedroom": "Bedroom",
+      "kitchen": "Kitchen",
+      "barbecue": "Private barbecue grill"
+    },
+    "location": {
+      "title": "Our location",
+      "description": "We are in Barra Seca, Ubatuba, on the northern coast of São Paulo state, Brazil.",
+      "action": "View location"
+    },
+    "support": {
+      "title": "Make yourself at home!",
+      "description": "We wish you a comfortable and peaceful stay. We are here to help whenever you need us.",
+      "action": "Contact us on WhatsApp"
+    }
   }
 }
