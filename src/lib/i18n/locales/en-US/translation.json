@@ -187,6 +187,10 @@
         "title": "No Visitors",
         "description": "Visitors are not permitted on the property."
       },
+      "pets": {
+        "title": "No pets allowed",
+        "description": "Pets are strictly prohibited throughout Chalés São Mateus, including accommodations and common areas, regardless of species, size, or breed."
+      },
       "occupancy": {
         "title": "Guest Limit",
         "description": "Do not exceed the number of guests specified in your reservation."
@@ -700,6 +704,157 @@
       "title": "Make yourself at home!",
       "description": "We wish you a comfortable and peaceful stay. We are here to help whenever you need us.",
       "action": "Contact us on WhatsApp"
+    }
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "description": "Quickly find answers to common questions about your stay.",
+    "search": {
+      "label": "Search questions",
+      "placeholder": "E.g. pool, check-out, Wi-Fi",
+      "clear": "Clear search",
+      "reset": "Clear filters"
+    },
+    "filterLabel": "Filter by topic",
+    "categories": {
+      "all": "All",
+      "stay": "Stay and access",
+      "amenities": "Amenities and facilities",
+      "rules": "Rules and safety",
+      "services": "Local services and support"
+    },
+    "results_one": "{{count}} question found",
+    "results_other": "{{count}} questions found",
+    "empty": {
+      "title": "No questions found",
+      "description": "Try different search terms or contact our team."
+    },
+    "support": {
+      "title": "Still have questions?",
+      "description": "We are here to help throughout your stay.",
+      "action": "Contact us on WhatsApp"
+    },
+    "items": {
+      "checkIn": {
+        "question": "What time is check-in?",
+        "answer": "Check-in is available from noon to 10 PM. We set the check-in time to allow our team to clean and prepare your chalet before you arrive.",
+        "keywords": "arrival entry keys time noon 12 22"
+      },
+      "earlyLateArrival": {
+        "question": "Can I arrive before noon or after 10 PM?",
+        "answer": "Please contact us on WhatsApp in advance to check availability. Arrivals outside regular check-in hours must be confirmed by our team.",
+        "keywords": "early late check-in arrival after hours 12 22"
+      },
+      "checkOut": {
+        "question": "What time is check-out?",
+        "answer": "Check-out must be completed by 10 AM, allowing our team to prepare the chalet for the next guests.",
+        "keywords": "departure leave leaving cleaning 10"
+      },
+      "lateDeparture": {
+        "question": "What happens if I check out late?",
+        "answer": "If the chalet is not vacated by 10 AM, an additional night's charge will automatically apply. Please respect the check-out time.",
+        "keywords": "late departure overtime fee extra charge"
+      },
+      "earlyDeparture": {
+        "question": "How do I check out before 8 AM?",
+        "answer": "Please let us know on WhatsApp in advance so we can arrange the key handover.",
+        "keywords": "early departure key return 8"
+      },
+      "access": {
+        "question": "Can I come and go at any time during my stay?",
+        "answer": "Yes. Guests may come and go at any time during their stay. From 10 PM to 8 AM, please enter and leave quietly to respect other guests.",
+        "keywords": "gate access curfew night quiet hours"
+      },
+      "mainGate": {
+        "question": "Does the main gate close automatically?",
+        "answer": "No. When entering or leaving, press the button to close the gate and make sure it is closed. The gate does not close automatically, to help prevent accidents.",
+        "keywords": "entrance parking garage automatic gate button"
+      },
+      "wifi": {
+        "question": "How do I connect to Wi-Fi?",
+        "answer": "The network names and password are available in the Wi-Fi section of this guide. Contact our team if you need help connecting.",
+        "keywords": "wifi internet network password wireless connection"
+      },
+      "poolHours": {
+        "question": "What are the swimming pool hours?",
+        "answer": "The pool is available daily from 9 AM to 9 PM. After closing, it undergoes maintenance and water treatment to prepare it for the following day.",
+        "keywords": "pool swim swimming opening closing hours 9 21"
+      },
+      "poolGate": {
+        "question": "Can I leave the pool gate open?",
+        "answer": "No. Keep the pool gate closed and latched at all times, even when guests are using the pool. Use the safety latch in the upper-right corner after entering or leaving.",
+        "keywords": "child safety latch fence gate lock"
+      },
+      "poolRestrictions": {
+        "question": "Can I use the pool during rain or storms?",
+        "answer": "Pool use is prohibited during storms, heavy rain, lightning, or thunder, even without rain, and during a power outage or unstable power supply. In these situations, leave the water and pool area immediately and wait until safe conditions have been restored.",
+        "keywords": "thunder lightning rain electricity power outage weather"
+      },
+      "kitchen": {
+        "question": "Do the chalets have a kitchen?",
+        "answer": "Yes. Every chalet has a fully equipped kitchen so you can prepare your own meals during your stay.",
+        "keywords": "cook cooking food meals kitchenette"
+      },
+      "barbecue": {
+        "question": "Do the chalets have barbecue grills?",
+        "answer": "Yes. Each chalet has its own private barbecue grill.",
+        "keywords": "bbq grill grilling outdoor"
+      },
+      "parking": {
+        "question": "Is parking available?",
+        "answer": "Yes. Chalés São Mateus provides parking for guests.",
+        "keywords": "car vehicle parking space garage"
+      },
+      "music": {
+        "question": "Are speakers allowed?",
+        "answer": "No. Playing music or audio through sound equipment is prohibited throughout Chalés São Mateus, 24 hours a day, regardless of volume. There are no daytime exceptions.",
+        "keywords": "speaker loudspeaker sound music noise audio cellphone"
+      },
+      "pets": {
+        "question": "Are pets allowed?",
+        "answer": "No. Chalés São Mateus is not pet-friendly. Pets are prohibited throughout the property, regardless of species, size, or breed.",
+        "keywords": "pet pets dog cat animal puppy kitten pet-friendly"
+      },
+      "quietHours": {
+        "question": "What are the quiet hours?",
+        "answer": "Quiet hours are from 10 PM to 8 AM. Respect other guests' rest by avoiding loud conversations, shouting, and noise. The ban on sound equipment applies all day.",
+        "keywords": "quiet time noise shouting sleep 22 8"
+      },
+      "smoking": {
+        "question": "Is smoking allowed?",
+        "answer": "Smoking is not allowed inside the chalets or in the pool area. It is permitted in other outdoor areas, provided you respect other guests. Never drop cigarette butts or ashes on the ground. Use an appropriate receptacle and make sure cigarettes are fully extinguished.",
+        "keywords": "smoker cigarettes tobacco butt ash disposal"
+      },
+      "visitors": {
+        "question": "Can I receive visitors or accommodate extra guests?",
+        "answer": "Visitors are not allowed on the property. The number of guests must not exceed the number specified in the reservation.",
+        "keywords": "visitor friend occupancy capacity extra people booking"
+      },
+      "poolFood": {
+        "question": "Can I eat or drink in the pool area?",
+        "answer": "Food and drinks are not allowed in the pool area. Glass cups or bottles, cans, and sharp objects are also prohibited.",
+        "keywords": "food drink beverage glass bottle can sharp object"
+      },
+      "electricity": {
+        "question": "What should I do before leaving my chalet?",
+        "answer": "Turn off the air conditioning and electrical devices that do not need to remain on. Unplug chargers and secure your accommodation. When leaving the property, make sure the gate is closed.",
+        "keywords": "air conditioner electric devices charger power safety gate"
+      },
+      "delivery": {
+        "question": "Can I order food delivery during my stay?",
+        "answer": "Yes. When placing an order, notify us on WhatsApp and provide your chalet number. As we have ten chalets, this helps us identify the order and let you know when your delivery arrives.",
+        "keywords": "delivery food order pizza restaurant courier"
+      },
+      "recommendations": {
+        "question": "Where can I find recommendations for restaurants, supermarkets, and tours?",
+        "answer": "See the Nearby Businesses and Experiences sections of this guide. They feature suggestions for local businesses, attractions, and services in Ubatuba, along with available contact information.",
+        "keywords": "restaurants grocery pharmacy sightseeing excursions aquarium tamar tours"
+      },
+      "contact": {
+        "question": "How can I contact the Chalés São Mateus team?",
+        "answer": "Contact us on WhatsApp using the button below, or visit the Contact section of this guide.",
+        "keywords": "phone whatsapp assistance help question contact"
+      }
     }
   }
 }

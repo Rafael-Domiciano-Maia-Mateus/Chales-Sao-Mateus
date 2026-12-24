@@ -187,6 +187,10 @@
         "title": "Visitantes",
         "description": "Não é permitida a entrada de visitantes nas dependências dos chalés."
       },
+      "pets": {
+        "title": "Proibida a entrada de pets",
+        "description": "É expressamente proibida a entrada e permanência de animais de estimação em todas as dependências dos Chalés São Mateus, incluindo acomodações e áreas comuns, independentemente da espécie, porte ou raça."
+      },
       "occupancy": {
         "title": "Limite de hóspedes",
         "description": "Não é permitido exceder o número de hóspedes informado na reserva."
@@ -700,6 +704,157 @@
       "title": "Sinta-se em casa!",
       "description": "Desejamos uma estadia confortável e tranquila. Estamos à disposição caso precise de ajuda.",
       "action": "Fale conosco pelo WhatsApp"
+    }
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "description": "Encontre rapidamente as respostas para as dúvidas mais comuns durante a sua estadia.",
+    "search": {
+      "label": "Buscar perguntas",
+      "placeholder": "Ex.: piscina, check-out, Wi-Fi",
+      "clear": "Limpar busca",
+      "reset": "Limpar filtros"
+    },
+    "filterLabel": "Filtrar por assunto",
+    "categories": {
+      "all": "Todas",
+      "stay": "Estadia e acesso",
+      "amenities": "Estrutura e serviços",
+      "rules": "Regras e segurança",
+      "services": "Comércios e atendimento"
+    },
+    "results_one": "{{count}} pergunta encontrada",
+    "results_other": "{{count}} perguntas encontradas",
+    "empty": {
+      "title": "Nenhuma pergunta encontrada",
+      "description": "Tente pesquisar com outras palavras ou fale com nossa equipe."
+    },
+    "support": {
+      "title": "Ainda tem dúvidas?",
+      "description": "Estamos à disposição para ajudá-lo durante sua estadia.",
+      "action": "Fale pelo WhatsApp"
+    },
+    "items": {
+      "checkIn": {
+        "question": "Qual é o horário de check-in?",
+        "answer": "O check-in pode ser realizado das 12h às 22h. O horário de entrada permite que nossa equipe prepare e higienize a acomodação para a sua chegada.",
+        "keywords": "entrada chegada chave horário 12 meio-dia"
+      },
+      "earlyLateArrival": {
+        "question": "Posso chegar antes das 12h ou depois das 22h?",
+        "answer": "Entre em contato com nossa equipe pelo WhatsApp com antecedência para verificar a possibilidade. A chegada fora do horário regular depende de confirmação.",
+        "keywords": "checkin antecipado atrasado flexibilidade chegar cedo tarde madrugada"
+      },
+      "checkOut": {
+        "question": "Até que horas preciso fazer o check-out?",
+        "answer": "O check-out deve ser realizado até as 10h, para que nossa equipe tenha tempo de preparar a acomodação para os próximos hóspedes.",
+        "keywords": "checkout saída partida limpeza 10 manhã"
+      },
+      "lateDeparture": {
+        "question": "O que acontece se eu ultrapassar o horário de check-out?",
+        "answer": "Caso a acomodação não seja desocupada até as 10h, será cobrada automaticamente uma nova diária. Pedimos que respeite o horário de saída.",
+        "keywords": "atraso permanência late checkout cobrança diária"
+      },
+      "earlyDeparture": {
+        "question": "Como faço para sair antes das 8h?",
+        "answer": "Avise nossa equipe pelo WhatsApp com antecedência para combinarmos a entrega da chave.",
+        "keywords": "madrugada saída antecipada chave checkout 8"
+      },
+      "access": {
+        "question": "Posso entrar e sair a qualquer horário durante a estadia?",
+        "answer": "Sim. Durante a hospedagem, não há restrição de horário para entrada e saída. Entre as 22h e as 8h, pedimos que circule em silêncio, respeitando o descanso dos demais hóspedes.",
+        "keywords": "portão acesso horário noite madrugada circulação"
+      },
+      "mainGate": {
+        "question": "O portão principal fecha automaticamente?",
+        "answer": "Não. Ao entrar ou sair, pressione o botão para fechar o portão e certifique-se de que ele ficou fechado. O fechamento não é automático, para evitar acidentes.",
+        "keywords": "entrada saída garagem portao controle botão fechamento"
+      },
+      "wifi": {
+        "question": "Como faço para conectar ao Wi-Fi?",
+        "answer": "As redes e a senha de acesso estão disponíveis na página Wi-Fi deste guia. Se encontrar dificuldades para se conectar, fale com nossa equipe.",
+        "keywords": "internet senha rede wireless conexão chales chalés chalés 2"
+      },
+      "poolHours": {
+        "question": "Qual é o horário de funcionamento da piscina?",
+        "answer": "A piscina está disponível diariamente das 9h às 21h. Após esse horário, é fechada para manutenção e tratamento da água, preparando-a para o dia seguinte.",
+        "keywords": "horários piscina natação banho limpeza 9 21"
+      },
+      "poolGate": {
+        "question": "Posso deixar o portão da piscina aberto?",
+        "answer": "Não. O portão deve permanecer fechado e travado, mesmo quando houver hóspedes na piscina. Ao entrar ou sair, acione o trinco de segurança no canto superior direito.",
+        "keywords": "criança acidentes portao piscina trinco fechadura"
+      },
+      "poolRestrictions": {
+        "question": "Posso utilizar a piscina durante chuvas ou tempestades?",
+        "answer": "É proibido utilizar a piscina durante tempestades, chuvas fortes, raios, relâmpagos ou trovões, mesmo sem chuva, e durante interrupção ou instabilidade no fornecimento de energia elétrica. Nessas situações, deixe a água e a área da piscina imediatamente e aguarde a normalização das condições de segurança.",
+        "keywords": "trovão relâmpago raios falta energia elétrica temporal chuva blackout"
+      },
+      "kitchen": {
+        "question": "Os chalés têm cozinha?",
+        "answer": "Sim. Todos os chalés possuem cozinha completa, para que você possa preparar suas próprias refeições durante a estadia.",
+        "keywords": "comida cozinhar fogão geladeira refeições"
+      },
+      "barbecue": {
+        "question": "Os chalés possuem churrasqueira?",
+        "answer": "Sim. Cada chalé possui sua própria churrasqueira individual.",
+        "keywords": "churrasco churrasqueira área externa grelha"
+      },
+      "parking": {
+        "question": "Há estacionamento?",
+        "answer": "Sim. Os Chalés São Mateus disponibilizam estacionamento para os hóspedes.",
+        "keywords": "carro veículo vaga garagem estacionar"
+      },
+      "music": {
+        "question": "É permitido utilizar caixas de som?",
+        "answer": "Não. O uso de aparelhos sonoros para reprodução de música ou áudio é proibido em todas as dependências dos Chalés São Mateus, 24 horas por dia, independentemente do volume. Não há exceções durante o dia.",
+        "keywords": "música alto falante speaker aparelho celular ruído barulho silêncio"
+      },
+      "pets": {
+        "question": "É permitido trazer animais de estimação?",
+        "answer": "Não. Os Chalés São Mateus não são pet friendly. A entrada e permanência de animais de estimação são proibidas em todas as dependências da hospedagem, independentemente da espécie, porte ou raça.",
+        "keywords": "pet pets cachorro gato animal estimação pequeno porte raça"
+      },
+      "quietHours": {
+        "question": "Qual é o horário de silêncio?",
+        "answer": "O horário de silêncio é das 22h às 8h. Respeite o descanso dos demais hóspedes, evitando conversas em voz alta, gritos e barulhos. A proibição de uso de som vale durante todo o dia.",
+        "keywords": "sossego barulho ruído noite madrugada silêncio 22 8"
+      },
+      "smoking": {
+        "question": "É permitido fumar nas dependências dos chalés?",
+        "answer": "É proibido fumar dentro das acomodações e na área da piscina. Nas demais áreas externas, é permitido, desde que respeitados os demais hóspedes. Nunca descarte bitucas ou cinzas no chão; utilize um recipiente apropriado e certifique-se de que o cigarro esteja completamente apagado.",
+        "keywords": "fumante cigarro tabaco cinzas bituca descarte"
+      },
+      "visitors": {
+        "question": "Posso receber visitas ou acomodar mais pessoas?",
+        "answer": "Não é permitida a entrada de visitantes nas dependências da hospedagem, nem exceder a quantidade de hóspedes informada na reserva.",
+        "keywords": "visitantes amigos convidados ocupação capacidade reserva pessoas extra"
+      },
+      "poolFood": {
+        "question": "É permitido consumir alimentos ou bebidas na piscina?",
+        "answer": "Não é permitido consumir alimentos ou bebidas na área da piscina. Também é proibida a entrada com copos ou garrafas de vidro, latas e objetos cortantes.",
+        "keywords": "comida bebida lanche vidro garrafa copo lata objetos alimentação"
+      },
+      "electricity": {
+        "question": "Quais cuidados devo ter ao sair do chalé?",
+        "answer": "Ao sair, desligue o ar-condicionado e os aparelhos elétricos que não precisam permanecer ligados. Retire os carregadores das tomadas e feche a acomodação. Ao sair da propriedade, certifique-se de que o portão ficou fechado.",
+        "keywords": "segurança elétrica energia tomada carregador ar condicionado economizar"
+      },
+      "delivery": {
+        "question": "Posso pedir delivery durante a estadia?",
+        "answer": "Sim. Ao realizar o pedido, avise nossa equipe pelo WhatsApp e informe o número do seu chalé. Como temos dez acomodações, isso nos ajuda a identificar o pedido e avisá-lo quando a entrega chegar.",
+        "keywords": "entrega entregador pizza lanche restaurante comida iFood pedido"
+      },
+      "recommendations": {
+        "question": "Onde encontro indicações de restaurantes, mercados e passeios?",
+        "answer": "Consulte as páginas Comércios por perto e Experiências deste guia. Nelas você encontrará sugestões de estabelecimentos, atrações e serviços em Ubatuba, com as informações disponíveis para contato.",
+        "keywords": "pizzaria restaurante supermercado farmácia passeio barco aquário tamar turismo mercado"
+      },
+      "contact": {
+        "question": "Como entro em contato com a equipe dos chalés?",
+        "answer": "Fale conosco pelo WhatsApp usando o botão abaixo ou consulte a página Contatos deste guia.",
+        "keywords": "telefone whatsapp atendimento ajuda problema dúvida responsável"
+      }
     }
   }
 }

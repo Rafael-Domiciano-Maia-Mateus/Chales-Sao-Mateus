@@ -1,5 +1,6 @@
 import {
   UserX,
+  PawPrint,
   Users,
   Ban,
   UtensilsCrossed,
@@ -33,6 +34,12 @@ export const legislationArticles = [
 ] as const
 
 export const generalRules: readonly RuleItem[] = [
+  {
+    id: 'pets',
+    icon: PawPrint,
+    titleKey: 'rules.general.pets.title',
+    descriptionKey: 'rules.general.pets.description',
+  },
   {
     id: 'visitors',
     icon: UserX,
