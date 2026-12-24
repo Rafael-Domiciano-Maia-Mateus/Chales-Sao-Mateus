@@ -1,0 +1,227 @@
+.page {
+  --transport-surface: var(--color-surface, #f3f1eb);
+  --transport-text: var(--color-text, #23352d);
+  --transport-muted: var(--color-text-secondary, #5a655e);
+  --transport-border: var(--color-border, #dadfd7);
+  --transport-accent: #285c49;
+  --transport-dark: #19483a;
+  --transport-icon-bg: #dce9df;
+  --transport-radius: 20px;
+  display: grid;
+  width: 100%;
+  gap: 26px;
+  max-width: 960px;
+  min-width: 0;
+  margin-inline: auto;
+  padding-bottom: 24px;
+  color: var(--transport-text);
+}
+
+.page *, .page *::before, .page *::after { box-sizing: border-box; }
+.page h1, .page h2, .page h3, .page p { margin: 0; }
+.page :is(a, summary):focus-visible {
+  outline: 3px solid #69a98e;
+  outline-offset: 3px;
+}
+.hero {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: clamp(20px, 4vw, 32px);
+  background: linear-gradient(130deg, #204737, #366b56);
+  border-radius: 25px;
+  color: #fff;
+}
+.heroIcon { flex-shrink: 0; margin-top: 3px; color: #e4efe7; }
+.hero h1 {
+  font-size: clamp(1.8rem, 5vw, 2.7rem);
+  line-height: 1.12;
+  letter-spacing: -.045em;
+  font-weight: 730;
+}
+.hero p {
+  color: #e2eee6;
+  font-size: .94rem;
+  line-height: 1.6;
+  margin-top: 8px;
+}
+.section { display: grid; gap: 12px; min-width: 0; }
+.sectionIntro { display: grid; gap: 7px; }
+.section h2 {
+  font-size: clamp(1.2rem, 4vw, 1.55rem);
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -.03em;
+}
+.section h3 { font-size: 1rem; line-height: 1.35; font-weight: 650; }
+.section p {
+  color: var(--transport-muted);
+  font-size: .92rem;
+  line-height: 1.55;
+}
+.operatorCard, .infoCard, .scheduleCard, .routeDetails, .supportCard {
+  border: 1px solid var(--transport-border);
+  border-radius: var(--transport-radius);
+  background: var(--transport-surface);
+  min-width: 0;
+}
+.operatorCard {
+  display: grid;
+  gap: 15px;
+  padding: clamp(18px, 4vw, 24px);
+}
+.operatorHeader, .infoCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.operatorHeader h3 { font-size: 1.15rem; margin-bottom: 4px; }
+.iconTile {
+  display: grid;
+  place-items: center;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  border-radius: 15px;
+  background: var(--transport-icon-bg);
+  color: var(--transport-accent);
+}
+.fare {
+  display: grid;
+  gap: 5px;
+  padding: 14px 0;
+  border-top: 1px solid var(--transport-border);
+  border-bottom: 1px solid var(--transport-border);
+}
+.fare .label { font-size: .8rem; font-weight: 600; }
+.price {
+  display: block;
+  font-size: clamp(1.8rem, 6vw, 2.2rem);
+  line-height: 1.2;
+  letter-spacing: -.045em;
+  font-variant-numeric: tabular-nums;
+}
+.fare p:last-child { font-size: .81rem; }
+.primaryLink, .secondaryLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 11px 14px;
+  border-radius: 13px;
+  text-decoration: none;
+  font-size: .91rem;
+  font-weight: 650;
+  text-align: center;
+}
+.primaryLink { background: var(--transport-accent); color: #fff; }
+.secondaryLink {
+  border: 1px solid var(--transport-border);
+  color: var(--transport-accent);
+  background: transparent;
+}
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  font-size: .88rem;
+  font-weight: 650;
+  text-decoration: none;
+  color: var(--transport-accent);
+}
+.section .note { font-size: .82rem; }
+.infoCard { padding: 16px; }
+.infoCard h3 { margin-bottom: 4px; }
+.notice {
+  display: flex;
+  gap: 11px;
+  padding: 15px;
+  border: 1px solid #e3cfac;
+  background: #f8eedc;
+  color: #775118;
+  border-radius: 16px;
+}
+.notice > svg { flex-shrink: 0; margin-top: 1px; }
+.notice h3 { color: #694611; margin-bottom: 4px; }
+.notice p { color: #6f552f; font-size: .86rem; }
+.scheduleList {
+  display: grid;
+  gap: 9px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.scheduleCard, .routeDetails summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 15px;
+  text-decoration: none;
+  color: var(--transport-text);
+}
+.scheduleText { flex: 1; display: grid; gap: 4px; }
+.scheduleText strong { font-size: .95rem; font-weight: 650; }
+.scheduleText > span { font-size: .79rem; color: var(--transport-muted); line-height: 1.4; }
+.scheduleCard > svg, .routeDetails summary > svg {
+  color: var(--transport-accent);
+  flex-shrink: 0;
+}
+.routeDetails { overflow: hidden; }
+.routeDetails summary {
+  cursor: pointer;
+  list-style: none;
+}
+.routeDetails summary::marker { content: ''; }
+.routeDetails summary::-webkit-details-marker { display: none; }
+.routeDetails summary:focus-visible { outline-offset: -4px; }
+.chevron { transition: transform .18s ease; }
+.routeDetails[open] .chevron { transform: rotate(180deg); }
+.routeList {
+  display: grid;
+  gap: 0;
+  padding: 0;
+  margin: 0 15px;
+  list-style: none;
+  border-top: 1px solid var(--transport-border);
+}
+.routeList li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--transport-border);
+  font-size: .92rem;
+}
+.lineNumber {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 46px;
+  padding: 5px 9px;
+  border-radius: 9px;
+  background: var(--transport-icon-bg);
+  color: var(--transport-accent);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.routeFooter { padding: 15px; }
+.routeFooter p { font-size: .85rem; }
+.supportGrid { display: grid; gap: 10px; }
+.supportCard { display: grid; gap: 11px; padding: 17px; align-content: start; }
+.supportCard p { font-size: .88rem; }
+@media (min-width: 650px) {
+  .page { gap: 30px; }
+  .supportGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fare { grid-template-columns: 1fr 1fr; align-items: center; gap: 20px; }
+}
+@media (hover: hover) {
+  .scheduleCard:hover { border-color: #7daa96; }
+  .primaryLink:hover { background: var(--transport-dark); }
+  .textLink:hover, .secondaryLink:hover { text-decoration: underline; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chevron { transition: none; }
+}

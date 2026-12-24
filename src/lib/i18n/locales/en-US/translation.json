@@ -856,5 +856,54 @@
         "keywords": "phone whatsapp assistance help question contact"
       }
     }
+  },
+  "transport": {
+    "title": "Transportation",
+    "description": "Information to help you plan your travel around Ubatuba during your stay.",
+    "bus": {
+      "title": "Public transportation",
+      "description": "Ubatuba's municipal bus service.",
+      "fareLabel": "Public bus fare",
+      "fareNote": "Reference fare published by the operator for {{year}}. Check the current fare before boarding.",
+      "website": "Visit the bus operator's website",
+      "menuHint": "On the SOU Ubatuba website, select Linhas e Horários (Routes and Schedules)."
+    },
+    "app": {
+      "title": "SOU Transporte app",
+      "description": "Find the bus tracking and timetable options offered by the operator.",
+      "action": "Visit official channels"
+    },
+    "notice": {
+      "title": "Plan your trip",
+      "description": "Schedules may change, especially on public holidays and during peak tourist season. Confirm the timetable and boarding location with the operator. Timetable entries indicate departures from the terminal or the neighborhood, not arrival times at your stop."
+    },
+    "schedules": {
+      "title": "Municipal bus timetables",
+      "description": "Reference documents published in 2024 with experimental schedules. Check with the bus operator for the latest timetables.",
+      "days": {
+        "weekdays": "Weekdays",
+        "saturday": "Saturdays",
+        "sunday": "Sundays"
+      },
+      "documentDate": "PDF · {{date}}",
+      "open": "Open bus timetable: {{day}} (PDF, new tab)",
+      "languageNote": "The original municipal PDFs are in Portuguese. Check the operator's specific schedule for public holidays."
+    },
+    "routes": {
+      "title": "Buses in the Barra Seca area",
+      "description": "Use the following routes as a starting point when checking local bus services.",
+      "listTitle": "Reference routes",
+      "reference": "2024 municipal transport survey",
+      "disclaimer": "These routes were listed in the municipal survey for access to Barra Seca Beach. This does not guarantee that they operate on every day, follow the same route, or have a stop close to the accommodation. Confirm with the bus operator.",
+      "source": "View municipal transport survey"
+    },
+    "support": {
+      "title": "Contact and assistance",
+      "sacTitle": "Bus customer service",
+      "sacDescription": "Customer service number announced by the municipality in October 2024. Check the operator's official channels for updated contact details.",
+      "sacSource": "Municipal announcement",
+      "chaletsDescription": "Need help planning your arrival or departure from the accommodation? Contact our team.",
+      "whatsapp": "Contact us on WhatsApp"
+    }
   }
 }

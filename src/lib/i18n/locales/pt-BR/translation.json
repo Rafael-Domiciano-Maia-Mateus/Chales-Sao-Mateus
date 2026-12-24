@@ -856,5 +856,54 @@
         "keywords": "telefone whatsapp atendimento ajuda problema dúvida responsável"
       }
     }
+  },
+  "transport": {
+    "title": "Transporte",
+    "description": "Informações para planejar seus deslocamentos durante a estadia em Ubatuba.",
+    "bus": {
+      "title": "Transporte público",
+      "description": "Transporte coletivo municipal de Ubatuba.",
+      "fareLabel": "Tarifa pública",
+      "fareNote": "Valor de referência de {{year}}, divulgado pela operadora. Consulte a tarifa vigente antes de embarcar.",
+      "website": "Consultar a operadora",
+      "menuHint": "No site da SOU Ubatuba, acesse a seção Linhas e Horários."
+    },
+    "app": {
+      "title": "Aplicativo SOU Transporte",
+      "description": "Consulte as opções de acompanhamento de ônibus e horários disponibilizadas pela empresa.",
+      "action": "Acessar canais oficiais"
+    },
+    "notice": {
+      "title": "Planeje sua viagem",
+      "description": "Os horários podem sofrer alterações, especialmente em feriados e na alta temporada. Confirme a programação e o ponto de embarque diretamente com a operadora. Os horários dos quadros referem-se às partidas do terminal ou do bairro, não à passagem no seu ponto."
+    },
+    "schedules": {
+      "title": "Quadros de horários da Prefeitura",
+      "description": "Documentos de referência publicados em 2024, com programação experimental. Consulte a operadora para confirmar os horários atualmente em vigor.",
+      "days": {
+        "weekdays": "Dias úteis",
+        "saturday": "Sábados",
+        "sunday": "Domingos"
+      },
+      "documentDate": "PDF · {{date}}",
+      "open": "Abrir quadro de horários: {{day}} (PDF, nova aba)",
+      "languageNote": "Os PDFs originais da Prefeitura estão em português. Para feriados, consulte a programação específica da operadora."
+    },
+    "routes": {
+      "title": "Ônibus na região da Barra Seca",
+      "description": "Use as linhas abaixo como ponto de partida para consultar o transporte na região.",
+      "listTitle": "Linhas de referência",
+      "reference": "Levantamento municipal de 2024",
+      "disclaimer": "As linhas constam no levantamento municipal de acesso à Praia da Barra Seca. Isso não garante que todas circulem nos mesmos dias, mantenham o itinerário ou tenham um ponto próximo à hospedagem. Confirme com a operadora.",
+      "source": "Consultar levantamento municipal"
+    },
+    "support": {
+      "title": "Contatos e atendimento",
+      "sacTitle": "SAC do transporte coletivo",
+      "sacDescription": "Canal de atendimento divulgado pela Prefeitura em outubro de 2024. Confirme os contatos atualizados nos canais oficiais da SOU.",
+      "sacSource": "Comunicado da Prefeitura",
+      "chaletsDescription": "Precisa de orientação sobre sua saída ou chegada à hospedagem? Fale com nossa equipe.",
+      "whatsapp": "Fale pelo WhatsApp"
+    }
   }
 }
